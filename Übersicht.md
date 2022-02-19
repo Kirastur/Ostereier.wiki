@@ -15,4 +15,4 @@ Kalender: Der Kalender lässt das Event um eine bestimmte Zeit an einem bestimmt
 * Das Plugin wird Deutsch-und-Englischsprachig zur Verfügung gestellt. Für weitere Übersetzungen könnt ihr und die Texte zuschicken.
 * Unterschiedliche Templates mit unterschiedlicher Spawnwarscheinlichkeit, unterschiedlichen Punkten und dem Aussehen der Eier.
 * Multiworldfähig. Daher auch als instanziertes Minigame spielbar.
-* Umfassende API mit 100 Funktionen und 15 Events.
+* Umfassende API mit 50 Funktionen und 15 Events.
