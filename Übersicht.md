@@ -9,3 +9,10 @@ Economy: Ist die persistente Punkteverwaltung mit Anbindung an Vault und TheNewE
 Scoreboard: Das Scoreboard zeigt dem Spieler die gesammelten Eier und Punkte an.
 Shop: Der Spieler kann sich im Shop von den gesammelten Punkten Items kaufen. Man kann auch seinen eigenen nicht von uns abhängigen Shop verwänden.
 Kalender: Der Kalender lässt das Event um eine bestimmte Zeit an einem bestimmten Tag starten und wieder stoppen.
+
+### Weitere Features
+* Es gibt verschiedene Einsammelmöglichkeiten z.B. darüber laufen oder draufschlagen.
+* Das Plugin wird Deutsch-und-Englischsprachig zur Verfügung gestellt. Für weitere Übersetzungen könnt ihr und die Texte zuschicken.
+* Unterschiedliche Templates mit unterschiedlicher Spawnwarscheinlichkeit, unterschiedlichen Punkten und dem Aussehen der Eier.
+* Multiworldfähig. Daher auch als instanziertes Minigame spielbar.
+* Umfassende API mit 100 Funktionen und 15 Events.
