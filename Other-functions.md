@@ -8,28 +8,26 @@ This is a multilanguage feature. It gets the localized text for a given TextID. 
 This is a multilanguage feature. It gets the localized error text for a given Ostereier-Exception. The texts are stores in the message.yml file.
 
 # PermissionManager
-	public boolean hasCommandPermission(CommandSender sender, UserAction action) {
-		return permissionManager.hasCommandPermission(sender, action);
-	}
+### hasCommandPermission
+    public boolean hasCommandPermission(CommandSender sender, UserAction action)
+Check if the player has the permission for a given action inside of the `/ostereier` resp. `/erastergg` command.
 
-	public boolean hasEditorPermission(CommandSender sender) {
-		return permissionManager.hasEditorPermission(sender);
-	}
+### hasEditorPermission
+    public boolean hasEditorPermission(CommandSender sender)
+Check if the player has the permission to place and remove eggs in the editor-mode.
 
-	public boolean hasGamePermission(CommandSender sender) {
-		return permissionManager.hasGamePermission(sender);
-	}
+### hasGamePermission
+    public boolean hasGamePermission(CommandSender sender)
+Check if the player has the permission to collect eggs in the game-mode.
 
-	public boolean hasShopPermission(CommandSender sender) {
-		return permissionManager.hasShopPermission(sender);
-	}
+### hasShopPermission
+    public boolean hasShopPermission(CommandSender sender)
+Check if the player has the permission to use the ostereier-shop (regardless of the way the open was requested).
 
-	public boolean hasAdminPermission(CommandSender sender) {
-		return permissionManager.hasAdminPermission(sender);
-	}
+### hasAdminPermission
+    public boolean hasAdminPermission(CommandSender sender)
+Check if the player has the permission to use the `/osteradmin` resp. `/easteradmin` command (including all actions there).
 
-	public boolean hasNotifyPermission(CommandSender sender) {
-		return permissionManager.hasNotifyPermission(sender);
-	}
-
-
+### hasNotifyPermission
+    public boolean hasNotifyPermission(CommandSender sender)
+Check if the player should receive notifications, e.g. when a game has started, or a Java exception occures inside the scheduler.
