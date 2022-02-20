@@ -1,20 +1,20 @@
 ### Was macht das Plugin?
 Das Plugin veranstaltet eine Ostereiersuche auf deinem Minecraft-Server.
 
-### Welche Funktionen sind enthalten
-Editor: Mit dem Editor kannst du Eier in der Welt verstecken.
+### Welche Funktionen sind enthalten?
+**Editor**: Benutze den integrierten Editor, um die Eier auszuwählen und in der Welt zu verstecken.
 
-Game: Das Game spawnt die Eier sodass alle Spieler sie einsammeln können.
+**Osterhase**: Das Plugin läßt die Eier dynamisch respawnen in Abhängigkeit der Besucheranzahl und der Aufsammelrate.
 
-Osterhase: Dynamisches Respawnen der Eier in Abhängigkeit der Besucheranzahl und der Aufsammelrate.
+**Game**: Die Spieler können die Eier einsammeln und dafür Punkte bekommen.
 
-Economy: Ist die persistente Punkteverwaltung mit Anbindung an Vault und TheNewEconomy. Bei Bedarf an weiteren Providern bitte melden.
+**Economy**: Eine persistente Punkteverwaltung mit Anbindung an externe Economy-Systeme (zur Zeit _Vault_ und _TheNewEconomy_. Bei Bedarf an weiteren Providern bitte melden.)
 
-Scoreboard: Das Scoreboard zeigt dem Spieler die gesammelten Eier und Punkte an.
+**Scoreboard**: Zeigt dem Spieler als Scoreboard die gesammelten Eier und Punkte an.
 
-Shop: Der Spieler kann sich im Shop von den gesammelten Punkten Items kaufen. Man kann auch seinen eigenen nicht von uns abhängigen Shop verwänden.
+**Shop**: Der Spieler kann sich im integrierten Shop von den gesammelten Punkten Itembelohnungen kaufen. 
 
-Kalender: Der Kalender lässt das Event um eine bestimmte Zeit an einem bestimmten Tag starten und wieder stoppen.
+**Kalender**: Über den Kalender lässt das Event zu einer bestimmten Zeit im Jahr starten und wieder stoppen.
 
 ### Weitere Features
 * Es gibt verschiedene Einsammelmöglichkeiten z.B. darüber laufen oder draufschlagen.
