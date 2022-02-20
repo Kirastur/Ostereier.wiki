@@ -10,7 +10,7 @@ Das Plugin veranstaltet eine Ostereiersuche auf deinem Minecraft-Server.
 * **Shop**: Der Spieler kann sich im integrierten Shop von den gesammelten Punkten Itembelohnungen kaufen. 
 * **Kalender**: Über den Kalender lässt das Ostereier-Event zu einer bestimmten Zeit im Jahr starten und wieder stoppen.
 
-### Was sind die weiteren Features?
+### Was sind weitere Features?
 * **Mehrsprachig**: Alle Textausgaben sind mehrsprachig und passen sich der Sprache des Spielers an. Standardmäßig werden Deutsch und Englisch mitgeliefert. Weitere Sprachen können durch Anpassen der Konfigurationsdatei hinzugefügt werden.
 * **Templates**: Verschiedenen Eiern können verschiedene Spawnwahrscheinlichkeiten und Belohnungspunkte zugeordnet werden.
 * **Flexible Konfiguration**: Das Plugin kann nicht nur für eine Ostereiersuche verwendet werden. Durch Anpassen der Spawn-Items und Einsammelmöglichkeiten (z.B. darüber laufen oder draufschlagen) kann jede Art von Suchspiel abgebildet werden. 
