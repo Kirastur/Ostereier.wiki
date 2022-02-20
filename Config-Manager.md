@@ -1,5 +1,5 @@
 # Overview
-The Config Manager is responsible for all configuration information. Normally this is the information stored in the three configuration files "config.yml", "player.yml" and "messages.yml". But you can use the API to add informationen from other sources, e.g. from your own plugin config.yml. Every source is called a "Section". Pets, Walls Rotators and GUI are global and must have a global unique name, where the others (Worldset, Rules and Templates) are only local.
+The Config Manager is responsible for all configuration information. Normally this information is stored in various files in the plugin's configuration directory. 
 
 # API functions
 
@@ -21,16 +21,29 @@ Get all template definitions as defined in the templates.yml file.
 
 ### findSpawnpoint
     public ConfigSpawnpoint findSpawnpoint(World world, Coordinate coordinate)
-Get the spawnpoint definition form the given coordinate
+Get the spawnpoint definition form the given [[coordinate]]. Spawnpoints are set by the editor and stored in the spawnpoints.yml file.
 
-public List<ConfigSpawnpoint> getSpawnpoints()
-public List<ConfigSpawnpoint> getSpawnpointsForWorld(World world)
-public List<World> getPopulatedWorlds()
-public String findCurrency(int amount, String currencyName, CommandSender sender)
-public ConfigShopOffer findShopeOffer(String offerId)
-public List<ConfigShopOffer> getShopOffers()
+### getSpawnpoints()
+    public List<ConfigSpawnpoint> getSpawnpoints()
+Get all spawnpoint definition. Spawnpoints are set by the editor and stored in the spawnpoints.yml file.
 
+### getSpawnpointsForWorld
+    public List<ConfigSpawnpoint> getSpawnpointsForWorld(World world)
+Get all spawnpoint definition from the given world. Spawnpoints are set by the editor and stored in the spawnpoints.yml file.
 
-### findConfigPet
-    public ConfigPet findConfigPet(String petName)
-Get the pet with the given name as defined in the "pet" section of the config. If no pet with this name is found, _null_ is returned. A pet is a global resource, so you cannot have two pets with the same name in different sections.
+### getPopulatedWorlds
+    public List<World> getPopulatedWorlds()
+Get all worlds which contains spawnpoints.
+
+### findCurrency
+    public String findCurrency(int amount, String currencyName, CommandSender sender)
+This is a multilanguage-feature. You can get the localized display name for the given currency. The _amount_ is used to detect if the singular or plural name is needed. The display names are defined in the currencies.yml file.
+
+### findShopOffer
+    public ConfigShopOffer findShopeOffer(String offerId)
+Find the definition of an shop offer as defined in the offers.yml file. The _offerId_ is the name of the configuration section.
+
+### getShopOffers
+    public List<ConfigShopOffer> getShopOffers()
+Get all shop offers definitions as defined in the offers.yml file.
+
