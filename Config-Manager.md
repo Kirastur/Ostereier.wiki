@@ -19,7 +19,10 @@ Find the definition of a template as defined in the templates.yml file. The _tem
     public List<ConfigTemplate> getTemplates()
 Get all template definitions as defined in the templates.yml file.
 
-public ConfigSpawnpoint findSpawnpoint(World world, Coordinate coordinate)
+### findSpawnpoint
+    public ConfigSpawnpoint findSpawnpoint(World world, Coordinate coordinate)
+Get the spawnpoint definition form the given coordinate
+
 public List<ConfigSpawnpoint> getSpawnpoints()
 public List<ConfigSpawnpoint> getSpawnpointsForWorld(World world)
 public List<World> getPopulatedWorlds()
