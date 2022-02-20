@@ -1,0 +1,30 @@
+## Updates
+There is no auto-update or version check for this plugin.
+
+## Privacy
+The plugin uses bstats to collect statistical data. This contains:
+
+* Number of players online
+* Minecraft server typ, name and version
+* Java version
+* Operating system type and version
+* Number of CPU Cores
+
+This can be disabled in plugins/bstats/config.yml. Please see https://bStats.org/ for more information.
+
+## Support
+For support please contact us at discord https://discord.gg/MBJjqUHQHR
+
+## What next?
+For the next versions of Ostereier we are planning the following features:
+
+* Rewrite the lore for Items bought from the Ostereier-Shop if the player changes his language
+* Optimize admin notifications
+* Handle lava and flowing water
+* Permission for Templates (Editor-Mode)
+* MYSQL Database for design-elemets and internal score storage
+* Placeholder API integration (PAPI)
+* Add animals as egghuntable objects
+* Open the shop by talking to an disguised NPC
+* Consumable items (items gives the player a permanent permission or add him to a LuckPerms group)
+* More economy provider (please give us a hint which provider you neeed)
