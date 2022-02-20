@@ -2,6 +2,7 @@
 * [[Erste Schritte]]
 * [[API]]
 > * [[Config Manager]]
+> * [[Other functions]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
 * [[Final Remarks]]
