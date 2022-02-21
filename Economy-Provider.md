@@ -1,0 +1,40 @@
+# Overview
+An Economy Provider is an interface to a persistent score storage. You can use the Internal Economy Provider (which writes the scores to the playerscores.yml file) or use a 3rd party plugin. To build you own gateway, you must implement the following interface:
+
+# public interface EconomyProvider
+### isReady();
+    public boolean isReady();
+Returns _true_ if the EconoyProvider is ready, and _false_ if not. The game will not start if the EconomyProvider is not ready.
+
+### getEggs
+    public int getEggs(OfflinePlayer player) throws OstereierException;
+Get the number of eggs the player has collected. If the EconomyProvider supports multiple currencies, the currency from the _eggCounterCurrencyName_ configuraton-parameter should be used.
+
+### incrementEggs
+    public void incrementEggs(OfflinePlayer player) throws OstereierException;
+Each time the player collects an egg, this counter is increased by one. 
+
+### setEggs
+    public void setEggs(OfflinePlayer player, int newEggAmount) throws OstereierException;
+Normally the egg-counter is increased automatically by one, each time the player collects an egg. But sometime it is necessary to adjust this by hand. 
+
+### getPoints
+    public int getPoints(OfflinePlayer player, String currency) throws OstereierException;
+Points are rewared to the player whe he puck up an egg. The amount and currenry of the points are defined in the ConfigEgg bayed on the eggs.yml file. 
+If no explicit currency is given, the implementation shoud use the default currency given in the _defaultRewardCurrencyName_ configuration parameter.
+
+### addPoints
+    public void addPoints(OfflinePlayer player, int pointsToAdd, String currency) throws OstereierException;
+Adds the number of given points in the given currency to the player. This happens normally when a player collects an egg and gets the rewards for it. Must not be negative.
+
+### removePoints
+    public void removePoints(OfflinePlayer player, int pointsToRemove, String currency) throws OstereierException;
+Removes the given number of points in the given currency from the player. This happens normally when a player buys an item in the integrated shop. Must not be negative.
+
+### commit
+    public void commit() throws OstereierException;
+Is called when a a set of Economy access is done (e.g. increment eggs and add ponts for it).
+
+### close
+    public void close();
+Closes the current economy provider. This function is called on a _relad_ or shutdown of the plugin.
