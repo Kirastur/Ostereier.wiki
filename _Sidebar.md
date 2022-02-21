@@ -3,6 +3,7 @@
 * [[API]]
 > * [[Config Manager]]
 > * [[Economy Manager]]
+> * [[Scoreboard Manager]]
 > * [[Other functions]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
