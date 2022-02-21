@@ -38,3 +38,16 @@ Is called when a a set of Economy access is done (e.g. increment eggs and add po
 ### close
     public void close();
 Closes the current economy provider. This function is called on a _relad_ or shutdown of the plugin.
+
+# Selecting the Economy Provider
+The EconomyProvider is selected by setting the _economyProvider_ configuration parameter. Possible values are:
+* NONE (no persistent store, only realtime data)
+* INTERNAL (use a flat file in the plugin's config directory, only supported for small servers)
+* DATABASE (not yet implemented)
+* VAULT (use Vault to access an external economy system, the "currency" feature is not supported)
+* CUSTOM (this plugin is sending an event where a 3rd party plugin must listen to)
+* TNE (direct integration to "The New Economy" plugin, fully support of different currencies)
+
+# Custom Economy Provider
+You can set the value to CUSTOM if you want to use your own EconomyProvider. I case of CUSTOM, an _OstereierGetCustomEconomyProviderEvent_ is sent to get your individual EconomyProvider.
+This event is sent on plugin start and on every _reload_. You plugin must listen to this event and call `event.setEconomyProvider` to set the desired Economy Provider.
