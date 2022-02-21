@@ -2,6 +2,7 @@
 * [[Erste Schritte]]
 * [[API]]
 > * [[Config Manager]]
+> * [[Economy Manager]]
 > * [[Other functions]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
