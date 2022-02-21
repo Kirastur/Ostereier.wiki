@@ -5,4 +5,5 @@
 > * [[Other functions]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
+> * [[Economy Provider]]
 * [[Final Remarks]]
