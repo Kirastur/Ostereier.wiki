@@ -15,6 +15,6 @@ A spawned egg doesn't stay on the map forever. If it's not collected in a given 
 After an egg is collected by a player, the spawnpoint is blocked for other eggs for a specific amount of time (like a cooldown). This prevents that player only harvest eggs at easy-to-reach positions. (Note: Collected eggs in this cooldown state count as placed for the respawn algorithm). The respawn delay (the cooldown duration) here is queried once when the player collects the egg.
 
 # Selecting the Bunny
-You can replace the default bunny by a custom one in the _OstereierGameStartEvent_. You custom plugin must listen to this event and call event.setCustomBunny to set the desired bunny.
+You can replace the default bunny by a custom one in the _OstereierGameStartEvent_. You custom plugin must listen to this event and call `event.setCustomBunny` to set the desired bunny.
 
-**Note**: The bunny does only control the number of eggs placed during thge game. If you want to change the eggs spawned itself, see [[Game Egg]].
+**Note**: The bunny does only control the number of eggs placed during thge game. If you want to change the eggs spawned itself, see [[GameEgg]].
