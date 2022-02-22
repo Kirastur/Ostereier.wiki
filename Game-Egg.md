@@ -1,5 +1,5 @@
 # Overview
-Each spawnpoint is associated with a template. A template is a set of eggs with different spawn rates . If the Game Manager decides to spawn an egg at a given spawnpoint, it asks the template to roll out a specifig ConfigEgg according to its probability. But you can override this mechanism and place your own egg insted. This egg do not need to be declared in the design (config-file), instead you can create your own egg by using the following interface:
+Each spawnpoint is associated with a template. A template is a set of eggs with different spawn rates . If the Game Manager decides to spawn an egg at a given spawnpoint, it asks the template to roll out a specific ConfigEgg according to its probability. But you can override this mechanism and place your own egg insted. This egg does not need to be declared in the design (config-file), instead you can create your own egg by using the following interface:
 
 # public interface GameEgg
 ### getWorld
@@ -24,10 +24,27 @@ If you build your own GameEgg, it's your response to create the object. But duri
 
 You can rely that this function is called only once, and the gemeHelper is delivered before every other function of the interface is called.
 
-public void placeEgg() throws OstereierException;
-public void decrementLifetime();
-public boolean pickupEgg(Player player) throws OstereierException;
-public void cancelEgg();
-public boolean isPlaced();
-public boolean isFinished();
+### placeEgg
+    public void placeEgg() throws OstereierException;
+This function is called after the _setGameHelper_ to place the egg on the map, this means e.g. draw the egg and set the initial lifetime.
+
+### decrementLifetime
+    public void decrementLifetime();
+This function is called as a Keepalive every second. You should decrement the lifetime on every call. When the lifetime is zero, you should call _cancelEgg_ to remove the egg from the map. This function is never called before _placeEgg_.
+
+### pickupEgg
+    public boolean pickupEgg(Player player) throws OstereierException;
+This function is called when the player pickups the egg. You should remove the egg from the map, award the player, play a pickup sound etc.
+
+### cancelEgg
+    public void cancelEgg();
+Cancel the egg before a player has collected it. This can happens if the lifetime reaches zero or the game ends. You must remove the egg from the world and set the respawn Lifetime (cooldown timer).
+
+### isPlaced
+    public boolean isPlaced();
+Return the draw-status of the egg. The egg gets placed during setup, so from the beginning this function must return _true_. As soon as the egg was collected (_pickupEgg_) or the egg was cancelled (_calcelEgg_) you must return _false_. This means the GameEgg is in the Cooldown phase where the Lifetime-counter still ticks down.
+
+### isFinished
+    public boolean isFinished();
+When the Lifetime has reached Zero, you must return _true_. This is the indicator for the Game Manager to remove his egg from all of his internal lists. 
 
