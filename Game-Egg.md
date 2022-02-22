@@ -103,3 +103,44 @@ Send a OstereierEggCancelEvent, so external plugins can react to the removal.
     public void rewardPlayer(GameEgg gameEgg, Player player) throws OstereierException
 Rewards the player with the points given in the GameEggs _ConfigEgg_. You must use `this` as first parameter, because the Helper is not aware of the GameEgg he is associated with.
 
+# public abstract class GameEggSimple implements GameEgg
+To help you dealing with the _GameEgg_ interface and the _GameHelper_ object we have build a simple class binding them together. Yo you don't need to setup basic stuff again and can focus on the business logic.
+
+The following function of the _GameEgg_ interface are completely handled by the GameEggSimple object, so you don't need to implement them in your derived work.
+
+    @Override
+    public World getWorld()
+
+    @Override
+    public Coordinate getCoordinate()
+
+    @Override
+    public ConfigEgg getConfigEgg()
+
+    @Override
+    public void setGameHelper(GameHelper newGameHelper)
+
+    @Override
+    public boolean isPlaced()
+
+    @Override
+    public UUID getUUID()
+
+
+
+
+protected GameEggSimple(ConfigEgg configEgg) {
+protected ConfigGame getConfigGame() {
+protected Bunny getBunny() {
+protected void drawEgg() {
+protected void undrawEgg() {
+protected void playSound(Sound sound) {
+protected void playPickupSound() {
+protected int calculateEggLifetime() {
+protected int calculateRespawnDelay() {
+protected boolean sendEggPickupEvent(Player player) {
+protected void sendEggCancelEvent() {
+protected void rewardPlayer(Player player) throws OstereierException {
+
+
+
