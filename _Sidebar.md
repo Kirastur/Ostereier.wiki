@@ -10,5 +10,6 @@
 > * [[Coordinate]]
 > * [[Bunny]]
 > * [[GameEgg]]
+> * [[DisplayEgg]]
 > * [[Economy Provider]]
 * [[Final Remarks]]
