@@ -46,5 +46,60 @@ Return the draw-status of the egg. The egg gets placed during setup, so from the
 
 ### isFinished
     public boolean isFinished();
-When the Lifetime has reached Zero, you must return _true_. This is the indicator for the Game Manager to remove his egg from all of his internal lists. 
+When the Lifetime has reached Zero, you must return _true_. This is the indicator for the Game Manager to remove his egg from all of his internal lists. At this poiont, all internal data must cleaned up.
+
+# public class GameHelper
+This object is given to your ConfigEgg Object as soon as it is added to the internal GameManager lists (mostly after the OstereierEggSpawnEvent has finished). It is personalized to the GameEgg it belogs to. You can call the functions of this object from inside of you GameEgg to reach internal functions normally not avail to public.
+
+### getConfigGame
+    public ConfigGame getConfigGame()
+Get the configuration of the game (the content of the _game_ section inside the plugin's config.yml file).
+
+### getBunny
+    public Bunny getBunny()
+Get the [[Bunny]] for the current game. The bunny is the mathematical algorithm for distributing eggs and various timers.
+
+### getWorld
+    public World getWorld()
+Get the world the egg should be placed to. This information is taken from the spawnpoint _location_.
+
+### getCoordinate
+    public Coordinate getCoordinate()
+Get the [[Coordinate]] the egg shoulkd be placed to. This information is taken from the spawnpoint _location_.
+
+### drawEgg
+    public void drawEgg(ConfigEgg configEgg)
+Draws the egg in the world. The drawing itself is done by the [[Display Manager]].
+
+### undrawEgg
+    public void undrawEgg()
+Removes the drawn egg from the world. The drawing and removal is done by the [[Display Manager]].
+
+### hasDrawnEgg
+    public boolean hasDrawnEgg()
+Check if the egg is currently drawn.
+
+### public UUID getUUID()
+    public UUID getUUID()
+Get the UUID for this egg-drawing from the [[Display Manager]]
+
+### getActivePlayer
+    public int getActivePlayer()
+Get the number of players aurrently collecting eggs. This information is needed as input for the bunny-algorithm.
+
+### playSound
+    public void playSound(Sound sound)
+Play a sound at the spawnpoint-location. Volume and pitch ar etaken from the game config.
+
+### sendEggPickupEvent
+    public boolean sendEggPickupEvent(ConfigEgg configEgg, Player player)
+Send a OstereierEggPickupEvent, so external plugins can react to the collect.
+
+### sendEggCancelEvent
+    public void sendEggCancelEvent(ConfigEgg configEgg)
+Send a OstereierEggCancelEvent, so external plugins can react to the removal.
+
+### rewardPlayer
+    public void rewardPlayer(GameEgg gameEgg, Player player) throws OstereierException
+Rewards the player with the points given in the GameEggs _ConfigEgg_. You must use `this` as first parameter, because the Helper is not aware of the GameEgg he is associated with.
 
