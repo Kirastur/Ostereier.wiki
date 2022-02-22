@@ -10,9 +10,20 @@ Must return the world the egg is placed in. Normally the world is set during obj
     public Coordinate getCoordinate();
 Must return the [[Coordinate]] where the egg is placed. Normally the Coordinate is set during object creation and will not change.
 
-public ConfigEgg getConfigEgg();
-public UUID getUUID();
-public void setGameHelper(GameHelper gameHelper);
+### getConfigEgg
+    public ConfigEgg getConfigEgg();
+Must return the ConfigEgg object associated with this GameEgg. Each GameEgg needs a ConfigEgg. Normally the ConfigEgg is is determined by random from the template and set during object creation, but you can return any ohter ConfigEgg you want. The ConfigEgg is needed to know how to draw the egg and what are the collect rewards.
+
+### getUUID
+    public UUID getUUID();
+Some eggs can move around (perhaps you will implement an animal as egg), so we need an mechanismn to identify an element as GameEgg. You _can_ use persistent data and write a UUID to the element, but if you have e.g. a block which cannot carry a persistent data, the [[Display Egg]] needs another way.
+
+### setGameHelper
+    public void setGameHelper(GameHelper gameHelper);
+If you build your own GameEgg, it's your response to create the object. But during object creation you don'nt know all the information needed to buildup the egg. So you handout an unfinished egg to the Game. As soon a the Game Manager accepts the custom egg, it calls this function and deliver you all the needed information in the _gameHelper_ object (see below). You custom egg must store the gameHelper object and use the functions presented there later in the game.
+
+You can rely that this function is called only once, and the gemeHelper is delivered before every other function of the interface is called.
+
 public void placeEgg() throws OstereierException;
 public void decrementLifetime();
 public boolean pickupEgg(Player player) throws OstereierException;
