@@ -9,6 +9,6 @@
 * [[Advanced Topics]]
 > * [[Coordinate]]
 > * [[Bunny]]
-> * [[Game Egg]]
+> * [[GameEgg]]
 > * [[Economy Provider]]
 * [[Final Remarks]]
