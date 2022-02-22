@@ -126,21 +126,29 @@ The following function of the _GameEgg_ interface are completely handled by the 
     @Override
     public UUID getUUID()
 
+The follwing functions are straightforward calling the corresponding _GameHelper_ function:
 
+    protected ConfigGame getConfigGame()
+    protected Bunny getBunny()
+    protected void drawEgg()
+    protected void undrawEgg()
+    protected void playSound(Sound sound)
+    protected boolean sendEggPickupEvent(Player player)
+    protected void sendEggCancelEvent()
+    protected void rewardPlayer(Player player) throws OstereierException
 
+### GameEggSimple _Constructor_
+    protected GameEggSimple(ConfigEgg configEgg)
+Create the object. The use of a static configEgg is mandantory (but it dosn't need to be taken from the design config).
 
-protected GameEggSimple(ConfigEgg configEgg) {
-protected ConfigGame getConfigGame() {
-protected Bunny getBunny() {
-protected void drawEgg() {
-protected void undrawEgg() {
-protected void playSound(Sound sound) {
-protected void playPickupSound() {
-protected int calculateEggLifetime() {
-protected int calculateRespawnDelay() {
-protected boolean sendEggPickupEvent(Player player) {
-protected void sendEggCancelEvent() {
-protected void rewardPlayer(Player player) throws OstereierException {
+### playPickupSound
+    protected void playPickupSound()
+Play the Pickup-Sound as given in the ConfigEgg.
 
+### calculateEggLifetime
+    protected int calculateEggLifetime()
+Ask the [[Bunny]] to get the regular Lifetime for this egg.
 
-
+### calculateRespawnDelay
+    protected int calculateRespawnDelay()
+Ask the [[Bunny]] to get the respawn delay (cooldown) for this egg.
