@@ -2,6 +2,7 @@
 * [[Erste Schritte]]
 * [[API]]
 > * [[Config Manager]]
+> * [[Editor Manager]]
 > * [[Economy Manager]]
 > * [[Scoreboard Manager]]
 > * [[Other functions]]
