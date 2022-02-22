@@ -17,4 +17,4 @@ After an egg is collected by a player, the spawnpoint is blocked for other eggs 
 # Selecting the Bunny
 You can replace the default bunny by a custom one in the _OstereierGameStartEvent_. You custom plugin must listen to this event and call event.setCustomBunny to set the desired bunny.
 
-**Note**: The bunny does only control the number of eggs placed during thge game. If you want to change the eggs spawned itself, see [[Game Eggs]].
+**Note**: The bunny does only control the number of eggs placed during thge game. If you want to change the eggs spawned itself, see [[Game Egg]].
