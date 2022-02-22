@@ -152,3 +152,6 @@ Ask the [[Bunny]] to get the regular Lifetime for this egg.
 ### calculateRespawnDelay
     protected int calculateRespawnDelay()
 Ask the [[Bunny]] to get the respawn delay (cooldown) for this egg.
+
+# Selecting a custom GameEgg
+When an Egg should spawn during the game, the GameManager sends an _OstereierEggSpawnEvent_. You custom plugin must listen to this event and call `event.setCustomGameEgg` to set your own GameEgg.
