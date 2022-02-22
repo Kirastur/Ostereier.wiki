@@ -8,5 +8,6 @@
 > * [[Other functions]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
+> * [[Bunny]]
 > * [[Economy Provider]]
 * [[Final Remarks]]
