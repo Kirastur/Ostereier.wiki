@@ -33,3 +33,24 @@ Remove the drawn egg from the world map.
 ### keepAlive
     public void keepAlive();
 This function is called every second. You can use it to reset or trigger some internal counters. Otherwiese ignore.
+
+# public abstract class DisplayEggSimple implements DisplayEgg
+
+protected DisplayEggSimple(World world, Coordinate coordinate, ConfigEgg configEgg, UUID uuid)
+protected void backupTarget()
+protected void restoreTarget()
+protected void drawBaseplate()
+protected void undrawBaseplate()
+
+@Override
+public World getWorld()
+
+@Override
+public Coordinate getCoordinate()
+
+@Override
+public ConfigEgg getConfigEgg()
+
+@Override
+public UUID getUUID()
+
