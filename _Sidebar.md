@@ -17,4 +17,5 @@
 > * [[EconomyProvider]]
 > * [[ItemSeal]]
 > * [[Orchestrator]]
+> * [[Bugs and Workarounds]]
 * [[Final Remarks]]
