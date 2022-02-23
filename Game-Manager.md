@@ -8,7 +8,7 @@ Returns _true_ if in at least one world the game is running. Otherwise _false_.
 
 ### isGameActive
     public boolean hasActiveGames()
-Returns _true_ if the game is active in the goven world. Otherwise _false_.
+Returns _true_ if the game is active in the given world. Otherwise _false_.
 
 ### getWorldsWithGame
     public List<World> getWorldsWithGame()
@@ -40,9 +40,9 @@ Check if there is an egg next to the player, and - if yes - collect it for the p
 
 ### playerPickupItemToCollect
     public boolean playerPickupItemToCollect(Player player, Item item) throws OstereierException
-A normal dropped item is reserved for the acting player. If he isn't collecting the item for a while, everyone can collect it. Normally a Gameegg is disabling this feature by setting a dummy as owner and enlarge the protected time ti infinity. So collecting the egg is only possible by one of the gamespecific methods (see _game_ section in the config file). But we offer you to use the standard collect machanismn instead. Then you can listen to the _EntityPickupItemEvent_ and call this API-function.
+A normal dropped item is reserved for the acting player. If he isn't collecting the item for a while, everyone can collect it. Normally a Gameegg is disabling this feature by setting a dummy as owner and enlarge the protected time to infinity. So collecting the egg is only possible by one of the gamespecific methods (see _game_ section in the config file). But we offer you to use the standard collect machanismn instead. Then you can listen to the _EntityPickupItemEvent_ and call this API-function.
 
 ### isProtectedArea
     public boolean isProtectedArea(Location location)
-Normally the player collects the eggs by clicking on them. To avoid a word damage if he accidentally click a bit next to the egg, the near area around each egg is protected. With this function you can check if the given location is part of one of these protected areas. The radius is gevien by the _protectedAreaAroundEggs_ parameter in the _game_ config.
+Normally the player collects the eggs by clicking on them. To avoid a word damage if he accidentally click a bit next to the egg, the near area around each egg is protected. With this function you can check if the given location is part of one of these protected areas. The radius is given by the _protectedAreaAroundEggs_ parameter in the _game_ config.
 
