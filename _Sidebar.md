@@ -11,6 +11,7 @@
 > * [[Other functions]]
 * [[Events]]
 > * [[OstereierEditorChangeEvent]]
+> * [[OstereierCustomDrawEggEvent]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
 > * [[Bunny]]
