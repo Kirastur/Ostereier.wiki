@@ -3,6 +3,7 @@
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
+> * [[Game Manager]]
 > * [[Economy Manager]]
 > * [[Scoreboard Manager]]
 > * [[Other functions]]
