@@ -70,3 +70,6 @@ If the place below the block is not solid, then an egg placed at the target posi
 ### undrawBaseplate
     protected void undrawBaseplate()
 If there was placed a barrier block below the egg _using drawBaseplate_, remove the barrier block and restore the original block.
+
+# Selecting a custom DisplayEgg
+The DisplayManager receives its command to draw an egg from EditorManager or GameManager. This instruction includes a _ConfigEgg_ object which describes the lookout of the egg. To use a custom DisplayEgg ,you must set the _mode_ property to CUSTOM there. Then the DisplayManager sends an OstereierCustomDrawEggEvent when this egg should be drawn. You custom plugin must listen to this event and call `event.setsetDisplayEgg` to set your own DisplayEgg.
