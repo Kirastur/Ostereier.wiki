@@ -10,6 +10,7 @@
 > * [[Calendar Manager]]
 > * [[Other functions]]
 * [[Events]]
+> * [[OstereierEditorChangeEvent]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
 > * [[Bunny]]
