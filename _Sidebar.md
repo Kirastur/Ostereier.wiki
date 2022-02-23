@@ -7,6 +7,7 @@
 > * [[Economy Manager]]
 > * [[Scoreboard Manager]]
 > * [[Shop Manager]]
+> * [[Calendar Manager]]
 > * [[Other functions]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
