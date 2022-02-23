@@ -23,6 +23,7 @@ For the next versions of Ostereier we are planning the following features:
 * Placeholder API integration (PAPI)
 * Rewrite the lore for Items bought from the Ostereier-Shop if the player changes his language
 * Optimize admin notifications
+* "CancelWithReason" for Events
 * Permission for Templates (Editor-Mode)
 * MYSQL Database for design-elemets and internal score storage
 * Add animals as egghuntable objects
