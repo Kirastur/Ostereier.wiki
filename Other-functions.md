@@ -1,3 +1,13 @@
+# Reload
+### reload(CommandSender initiator)
+    public void reload(CommandSender initiator) throws OstereierException
+Reloads all parts of the configuration.
+
+# Status
+### isDisabled
+    public boolean isDisabled()
+Returns _true_ if the orchestrator is already shut down (mostly as part of a server shutdown). In this state you cannot use any API-functions.
+
 # Text Manager
 ### findText
     public String findText(String name, CommandSender sender)
