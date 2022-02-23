@@ -19,6 +19,7 @@
 > * [[EconomyProvider]]
 > * [[ItemSeal]]
 > * [[Multilanguage]]
+> * [[Multiworld]]
 > * [[Orchestrator]]
 > * [[Bugs and Workarounds]]
 * [[Final Remarks]]
