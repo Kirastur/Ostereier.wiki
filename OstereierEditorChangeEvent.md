@@ -4,7 +4,7 @@ This event is sent when the state of the editor changes. This can be:
 * Switching the Template
 * Ending the Editor
 
-# public class OstereierEditorChangeEvent extends Event
+# OstereierEditorChangeEvent Class
 
 ### isEditorActive
     public boolean isEditorActive()
