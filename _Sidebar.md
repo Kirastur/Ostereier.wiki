@@ -18,6 +18,7 @@
 > * [[DisplayEgg]]
 > * [[EconomyProvider]]
 > * [[ItemSeal]]
+> * [[Multilanguage]]
 > * [[Orchestrator]]
 > * [[Bugs and Workarounds]]
 * [[Final Remarks]]
