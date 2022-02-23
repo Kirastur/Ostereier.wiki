@@ -6,6 +6,7 @@
 > * [[Game Manager]]
 > * [[Economy Manager]]
 > * [[Scoreboard Manager]]
+> * [[Shop Manager]]
 > * [[Other functions]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
