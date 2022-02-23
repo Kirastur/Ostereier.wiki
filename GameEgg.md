@@ -104,7 +104,7 @@ Send a OstereierEggCancelEvent, so external plugins can react to the removal.
 Rewards the player with the points given in the GameEggs _ConfigEgg_. You must use `this` as first parameter, because the Helper is not aware of the GameEgg he is associated with.
 
 # public abstract class GameEggSimple implements GameEgg
-To help you dealing with the _GameEgg_ interface and the _GameHelper_ object we have build a simple class binding them together. Yo you don't need to setup basic stuff again and can focus on the business logic.
+To help you dealing with the _GameEgg_ interface and the _GameHelper_ object we have build a simple class binding them together. You don't need to setup basic stuff again and can focus on the business logic.
 
 The following function of the _GameEgg_ interface are completely handled by the GameEggSimple object, so you don't need to implement them in your derived work.
 
