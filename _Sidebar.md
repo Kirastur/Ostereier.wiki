@@ -13,4 +13,5 @@
 > * [[GameEgg]]
 > * [[DisplayEgg]]
 > * [[Economy Provider]]
+> * [[ItemSeal]]
 * [[Final Remarks]]
