@@ -12,6 +12,6 @@
 > * [[Bunny]]
 > * [[GameEgg]]
 > * [[DisplayEgg]]
-> * [[Economy Provider]]
+> * [[EconomyProvider]]
 > * [[ItemSeal]]
 * [[Final Remarks]]
