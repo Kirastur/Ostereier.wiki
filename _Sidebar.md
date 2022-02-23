@@ -13,6 +13,7 @@
 > * [[OstereierEditorChangeEvent]]
 > * [[OstereierCustomDrawEggEvent]]
 > * [[OstereierGameStartEvent]]
+> * [[OstereierGameStopEvent]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
 > * [[Bunny]]
