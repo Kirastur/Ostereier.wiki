@@ -1,5 +1,5 @@
 # Overview
-In normal operation mode the spawnpoints are bound to a specific word. This means, an egg placed in the world "world" wil never spawn in the world "world_the_end". 
+In normal operation mode the spawnpoints are bound to a specific word. This means, an egg placed in the world "world" will never spawn in the world "world_the_end". 
 
 But if you plan to implement the easteregg hunt as an intanciated minigame with multiple parallel worlds running the same map, the world-binding of spawnpoints is not very helpfull.
 
