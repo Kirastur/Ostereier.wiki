@@ -48,6 +48,8 @@ The EconomyProvider is selected by setting the _economyProvider_ configuration p
 * CUSTOM (this plugin is sending an event where a 3rd party plugin must listen to)
 * TNE (direct integration to "The New Economy" plugin, fully support of different currencies)
 
+**_Please write us on discord if you need additional Economy Providers_**
+
 # Custom Economy Provider
 You can set the value to CUSTOM if you want to use your own EconomyProvider. I case of CUSTOM, an _OstereierGetCustomEconomyProviderEvent_ is sent to get your individual EconomyProvider.
 This event is sent on plugin start and on every _reload_. You plugin must listen to this event and call `event.setEconomyProvider` to set the desired Economy Provider.
