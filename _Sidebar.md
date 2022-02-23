@@ -9,6 +9,7 @@
 > * [[Shop Manager]]
 > * [[Calendar Manager]]
 > * [[Other functions]]
+* [[Events]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
 > * [[Bunny]]
