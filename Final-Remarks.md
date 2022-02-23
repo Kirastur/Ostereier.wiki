@@ -18,12 +18,13 @@ For support please contact us at discord https://discord.gg/MBJjqUHQHR
 ## What next?
 For the next versions of Ostereier we are planning the following features:
 
+* Handle flowing water and lava
+* Improve compatibility with WorldGuard
+* Placeholder API integration (PAPI)
 * Rewrite the lore for Items bought from the Ostereier-Shop if the player changes his language
 * Optimize admin notifications
-* Handle lava and flowing water
 * Permission for Templates (Editor-Mode)
 * MYSQL Database for design-elemets and internal score storage
-* Placeholder API integration (PAPI)
 * Add animals as egghuntable objects
 * Open the shop by talking to an disguised NPC
 * Consumable items (items gives the player a permanent permission or add him to a LuckPerms group)
