@@ -20,7 +20,7 @@ Get an immutable list of all eggs placed in the given world. (Eggs which are alr
 
 ### getPlayerScores
     public List<PlayerScore> getPlayerScores(World world)
-Get the nonpermanent score of a player. The score is reset if the game ends. You can use the [[Economy Provider]] to get the permanent score.
+Get the nonpermanent score of a player. The score is reset if the game ends. You can use the [[EconomyProvider]] to get the permanent score.
 
 ### startGame
     public void startGame(World world) throws OstereierException
