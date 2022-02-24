@@ -12,7 +12,7 @@ Let's have an example: You have three eggs (egg1, egg2 and egg3) with a probabil
 
 # Parameters
 ## egg
-    egg: (Name of an egg taken from eggs.yml)
+    egg: <Name of an egg taken from eggs.yml>
 Define an egg as the member of this template. See [[eggs]].
 
 ## probability
