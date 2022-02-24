@@ -3,6 +3,7 @@
 * [[Configuration]]
 > * [[Eggs]]
 > * [[Templates]]
+> * [[Spawnpoints]]
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
