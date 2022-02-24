@@ -14,6 +14,7 @@
 > * [[OstereierCustomDrawEggEvent]]
 > * [[OstereierGameStartEvent]]
 > * [[OstereierGameStopEvent]]
+> * [[OstereierEggSpawnEvent]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
 > * [[Bunny]]
