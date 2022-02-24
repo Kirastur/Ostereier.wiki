@@ -2,6 +2,7 @@
 * [[Erste Schritte]]
 * [[Configuration]]
 > * [[Eggs]]
+> * [[Templates]]
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
