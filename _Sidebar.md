@@ -8,6 +8,7 @@
 > * [[Scoreboard Manager]]
 > * [[Shop Manager]]
 > * [[Calendar Manager]]
+> * [[Display Manager]]
 > * [[Other functions]]
 * [[Events]]
 > * [[OstereierEditorChangeEvent]]
