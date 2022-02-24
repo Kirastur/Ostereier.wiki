@@ -1,5 +1,5 @@
 # Overview
-This is an informational event and send when a player pickups an egg. You can use this event e.g. to increment counters or stop the game when the first player has collected a given amount of eggs.
+This is an informational event and send when a player pickups an egg. You can use this event e.g. to increment counters or stop the game when the first player has collected a given amount of eggs. You can cancel this event to prevent the player from collecting the egg.
 
 # OstereierEggPickupEvent Class
 ### getWorld
