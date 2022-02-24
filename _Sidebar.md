@@ -1,5 +1,6 @@
 * [[Überblick]]
 * [[Erste Schritte]]
+* [[Configuraton]]
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
