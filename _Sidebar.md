@@ -16,6 +16,7 @@
 > * [[OstereierGameStopEvent]]
 > * [[OstereierEggSpawnEvent]]
 > * [[OstereierEggPickupEvent]]
+> * [[OstereierEggCancelEvent]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
 > * [[Bunny]]
