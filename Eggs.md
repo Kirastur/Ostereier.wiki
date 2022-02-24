@@ -27,7 +27,7 @@ Define the number of points the player earns when he collect this egg. Only posi
 
 ## rewardCurrency
     rewardCurrency: <String>
-_Default: (Value from the "defaultRewardCurrencyName" configuration parameter)_
+_Default: <Value from the "defaultRewardCurrencyName" configuration parameter>_
 
 The plugin supports multiple currencies. Here you can define the currency of the _rewardAmount_ points.
 
