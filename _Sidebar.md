@@ -4,6 +4,7 @@
 > * [[Eggs]]
 > * [[Templates]]
 > * [[Spawnpoints]]
+> * [[Currencies]]
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
