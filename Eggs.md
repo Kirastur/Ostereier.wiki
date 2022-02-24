@@ -1,0 +1,47 @@
+# Overview
+Eggs are the collectable item in this game. You can use the editor to place the eggs on different spawnpoints. Then you start the game, this will randomly spawn the eggs, so the player can collect them. The plugin takes care about respawning and the respawn rate.
+
+There can be different types of eggs, all with a different paintings and rewards. They are defined in the **eggs.yml** file. This file contains an unordered list of egg definitions. Internally the eggs are identified by their configration section name.
+
+# Parameters
+## material
+    material: <material>
+Define the material of the egg, e.g. `egg`, `CAT_SPAWN_EGG` or `DRAGON_EGG`. **This parameter is mandantory**. As long as the parameter _safeMode_ is set to _true_ in the starup section of the plugin's config.yml, you can only use variuos kind of eggs (normal Eggs, SpawnEggs and DragonEggs). Only these items are validated to be compatible with all the mechanismns this plugin deliveres. Please see the [Spigot Material Documentation](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for a list of materials.
+
+## mode
+    mode: ITEM | BLOCK | CUSTOM
+_Default: ITEM_
+
+Define in which way the _material_ should be drawn. This can be:
+* **ITEM**: Is a collectable ItemStack (a "drop")
+* **BLOCK**: Is a block on the map
+* **CUSTOM**: Is custom block where a 3rd party plugin is responsible for drawing the egg
+
+## rewardAmount
+    rewardAmount: <Integer>
+_Default: 0_
+
+Define the number of points the player earns when he collect this egg. Only positive integers are allowed here.
+
+**Important**: The default value is zero, so you *MUST* set this parameter if you want to reward the player.
+
+## rewardCurrency
+    rewardCurrency: <String>
+_Default: (Value from the "defaultRewardCurrencyName" configuration parameter)_
+
+The plugin supports multiple currencies. Here you can define the currency of the _rewardAmount_ points.
+
+## pickupSound
+    pickupSound: <Minecraft Sound Name>
+_Default: (none)_
+
+Define the sound which should be playerd to the player when he picks up the egg. Must be a valid minecraft sound name. Please see [Spigot Sound Documentation](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) for a list of valid sound names.
+
+# Example
+The following example describes a cat spawn egg called "demo1" which rewards the player with one point in the default currency:
+
+    demo1:
+        material: CAT_SPAWN_EGG
+        rewardAmount: 1
+        pickupSound: ENTITY_ITEM_PICKUP
+
