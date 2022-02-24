@@ -5,6 +5,7 @@
 > * [[Templates]]
 > * [[Spawnpoints]]
 > * [[Currencies]]
+> * [[Offers]]
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
