@@ -21,6 +21,7 @@
 > * [[OstereierGetCustomEconomyProviderEvent]]
 > * [[OstereierPlayerOpenShopEvent]]
 > * [[OstereierShopFindOfferEvent]]
+> * [[OstereierPlayerBuyItemEvent]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
 > * [[Bunny]]
