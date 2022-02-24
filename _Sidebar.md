@@ -18,6 +18,7 @@
 > * [[OstereierEggPickupEvent]]
 > * [[OstereierEggCancelEvent]]
 > * [[OstereierScoreboardUpdateEvent]]
+> * [[OstereierGetCustomEconomyProviderEvent]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
 > * [[Bunny]]
