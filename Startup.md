@@ -2,7 +2,7 @@
 The "startup" configuration is only read at startup. It contains setting about the general plugin behaviour.
 
 # Parameters in the section "startup"
-## safeeMode
+## safeMode
 _Default: true_
 
 In principle you can use all Meterials as Icon for the eggs. But some Materials have special effects which we don't handle in our code. Therefore we only allow approved Materials as eggs. This is the "SafeMode". If you want to disable this check, set the option to _false_. **Do this on your own risk.**
