@@ -1,5 +1,6 @@
 * [[Überblick]]
 * [[Erste Schritte]]
+* [[Configuration]]
 * [[Files]]
 > * [[Eggs]]
 > * [[Templates]]
