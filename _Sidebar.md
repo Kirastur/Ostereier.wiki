@@ -6,6 +6,7 @@
 > * [[Spawnpoints]]
 > * [[Currencies]]
 > * [[Offers]]
+> * [[Playerscores]]
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
