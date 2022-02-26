@@ -2,6 +2,7 @@
 * [[Erste Schritte]]
 * [[Configuration]]
 > * [[Startup]]
+> * [[Editor]]
 * [[Files]]
 > * [[Eggs]]
 > * [[Templates]]
