@@ -7,6 +7,7 @@
 > * [[Currencies]]
 > * [[Offers]]
 > * [[Playerscores]]
+> * [[Messages]]
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
