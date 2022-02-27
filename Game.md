@@ -1,7 +1,7 @@
 # Overview
 The game is the main part of this plugin. It implemens the easteregg hunt by spawning the eggs and let the players collect them.
 
-# Parameters in the section "editor"
+# Parameters in the section "game"
 First you have the option to configure which options the player can use to collect the eggs.
 
 **Beware**: Not all mechanisms are working in all scenarios.
