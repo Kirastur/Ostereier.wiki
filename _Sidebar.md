@@ -3,6 +3,7 @@
 * [[Configuration]]
 > * [[Startup]]
 > * [[Editor]]
+> * [[Bunny]
 * [[Files]]
 > * [[Eggs]]
 > * [[Templates]]
