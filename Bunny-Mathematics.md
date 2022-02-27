@@ -1,5 +1,5 @@
 # Overview
-The bunny is the mathematic distribution logic how eggs are spawned. You can use the internal bunny (which takes its configuration from the _bunny_ configuration section of the plugin's config.yml file) or define you own bunny. To build you own bunny, you must implement the following interface:
+The [[bunny]] is the mathematic distribution logic how eggs are spawned. You can use the internal bunny (which takes its configuration from the _bunny_ configuration section of the plugin's config.yml file) or define you own bunny. To build you own bunny, you must implement the following interface:
 
 # public interface Bunny
 ### calculateEggsNeeded
