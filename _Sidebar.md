@@ -1,5 +1,6 @@
 * [[Überblick]]
 * [[Erste Schritte]]
+* [[Commands]]
 * [[Permissions]]
 * [[Configuration]]
 > * [[Startup]]
