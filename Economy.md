@@ -14,7 +14,7 @@ Select the provider for the persistent store.  Possible provider are:
 * CUSTOM (this plugin is sending an event where a 3rd party plugin must listen to)
 * TNE (direct integration to "The New Economy" plugin, fully support of different currencies)
 
-Please drop us a mail if you need integration into other 3rd party economy plugin
+See [[EconomyProvider]] for more information. Please drop us a mail if you need integration into other 3rd party economy plugins.
 
 ## defaultRewardCurrencyName
     defaultRewardCurrencyName: String
