@@ -7,6 +7,7 @@
 > * [[Game]]
 > * [[Economy]]
 > * [[Scoreboard]]
+> * [[Calendar]]
 * [[Files]]
 > * [[Eggs]]
 > * [[Templates]]
