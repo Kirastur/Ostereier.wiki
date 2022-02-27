@@ -5,17 +5,36 @@ Start or stop the ostereier-editor in the world you are currently in. In the Edi
 Eggs are grouped into templates to have a predefined set of eggs with different probabilities. See [[Templates]] to get more information about the calculations. You define [[Eggs]] and [[Templates]] in the configuration file. The command here is to switch between different templates inside the Editor.
 
 ### /ostereier game start|stop|auto
-After you have placed the eggs on the map, you can start the game to let other players to collect the eggs. See [[Bunny]] and [Templates]] for the calculation rules. You can start and stop the game independently for the different worlds.
+After you have placed the eggs on the map, you can start the game to let other players to collect the eggs. See [[Bunny]] and [Templates]] for the calculation rules. You can start and stop the game independently for the different worlds (see `osteradmin` below).
 
-The parameter "auto" checks the [[Calendar]] to manually start or stop the game according to the calendar rules. If the world is not listed in the calendar configuration, the current state will not change
+The parameter "auto" checks the [[Calendar]] to manually start or stop the game according to the calendar rules. If the world is not listed in the calendar configuration, the current state will not change.
 
 ### /ostereier shop
-After the players have collected some eggs and were arwared with points, they can open the shop to trade in their points to predefined [[Offers]]. The shop shop is so designed that the players they can sell their bought items back and get the full points credited.
+After the players have collected some eggs and were arwared with points, they can open the shop to trade in their points to predefined [[Offers]]. The shop is so designed that the players they can sell their bought items back and get the full points credited.
 
+### /ostereier list eggs|template|worlds
+Get some information from the varous config files. See the [[files]] section on the right to get mor infomation how you can configre the ostereier-plugin using the different configration files.
 
-	GAME("game", STARTSTOPAUTO),
-	SHOP("shop", NONE),
-	LIST("list", CONFIG),
+### /ostereier info
+Set some realtime statistics.
+
+### /ostereier reload
+Reload the configuration from the configuration files.
+
+### /ostereier help
+List the actions the current player has the permisison for.
+
+***
+
+	EDITORSTART("editorstart", WORLDS),
+	EDITORSTOP("editorstop", NONE),
+	GAMESTART("gamestart", WORLDS),
+	GAMESTOP("gamestop", WORLDS),
+	GAMEAUTO("gameauto", WORLDS),
+	GAMEAUTOALL("gameautoall", NONE),
+	SHOP("shop", PLAYER),
 	INFO("info", NONE),
 	RELOAD("reload", NONE),
 	HELP("help", NONE);
+
+
