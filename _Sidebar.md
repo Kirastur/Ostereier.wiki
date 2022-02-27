@@ -37,7 +37,7 @@
 > * [[OstereierPlayerSellItemEvent]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
-> * [[Bunny]]
+> * [[Bunny Mathematics]]
 > * [[GameEgg]]
 > * [[DisplayEgg]]
 > * [[EconomyProvider]]
