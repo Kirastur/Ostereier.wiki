@@ -4,6 +4,7 @@
 > * [[Startup]]
 > * [[Editor]]
 > * [[Bunny]]
+> * [[Game]]
 * [[Files]]
 > * [[Eggs]]
 > * [[Templates]]
