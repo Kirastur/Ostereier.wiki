@@ -5,6 +5,7 @@
 > * [[Editor]]
 > * [[Bunny]]
 > * [[Game]]
+> * [[Economy]]
 * [[Files]]
 > * [[Eggs]]
 > * [[Templates]]
