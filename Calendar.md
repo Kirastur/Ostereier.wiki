@@ -25,7 +25,7 @@ Start of the easteregg event
 
 ### eventEnd
     eventEnd: DateTime
-_Default:2022-04-24 17:00_
+_Default: 2022-04-24 17:00_
 
 End of the easteregg event.
 
