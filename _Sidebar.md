@@ -1,5 +1,5 @@
 * [[Überblick]]
-* [[Erste Schritte]]
+* [[First Steps]]
 * [[Commands]]
 * [[Permissions]]
 * [[Configuration]]
