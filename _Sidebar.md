@@ -6,6 +6,7 @@
 > * [[Bunny]]
 > * [[Game]]
 > * [[Economy]]
+> * [[Scoreboard]]
 * [[Files]]
 > * [[Eggs]]
 > * [[Templates]]
