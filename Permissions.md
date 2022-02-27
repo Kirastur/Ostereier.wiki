@@ -24,7 +24,7 @@ Can use `/ostereier game` to start and stop the game in the world he is currentl
 ## ostereier.command.shop
 _Default: op_
 
-Can use `/ostereier shop` to open the shop. We think, normally you wold talk to an NPC to open the shop, so we have set the default for the commandline-option to "op "only. Please remember, the player also needs the "ostereier.shop" permission to _use_ the shop.
+Can use `/ostereier shop` to open the shop. We think, normally you wold talk to an NPC to open the shop, so we have set the default for the commandline-option to "op" only. Please remember, the player also needs the "ostereier.shop" permission to _use_ the shop.
 
 ## ostereier.command.list
 _Default: op_
@@ -42,27 +42,34 @@ _Default: op_
 can use the `/ostereier reload` command to reload the configuration.
 
 # Subsystem permission 
-
    
-  ostereier.editor:
-    description: "Darf im Editor-Modus Ostereier setzen und wieder entfernen"
-    default: op
+## ostereier.editor
+_Default: op_
+
+Is allowed to place and remove eggs in Editor-Mode.
     
-  ostereier.game:
-    description: "Darf im Game-Modus Ostereier suchen und einsammeln"
-    default: true
+## ostereier.game
+_Default: true_
+
+Is allowed to collect eggs in Game-Mode.
     
-  ostereier.shop:
-    description: "Darf im internen Shop Punkte gegen Ostereier-Belohnungen eintauschen"
-    default: true
+## ostereier.shop
+_Default: true_
+
+Can use the shop to buy items for their collected egg points.
     
-  ostereier.admin:
-    description: "Darf den /osteradmin Befehl verwenden"
-    default: op
+## ostereier.admin
+_Default: op_
+
+Can use the `/osteradmin` command resp. the `/easteradmin` alias. There are no further permissions to limit the _osteradmin_ command to specific actions.
   
-  ostereier.notify:
-    description: "Bekommt Ostereier-Alarme und Fehlermeldungen"
-    default: op
+## ostereier.notify
+_Default: op_
+
+Receives notofications about alarms and errors from the ostereier plugin.
+
+# Groupings
+
   
   ostereier.command.*:
     description: "Darf alle /ostereier Funktionen aufrufren"
