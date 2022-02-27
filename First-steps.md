@@ -11,3 +11,13 @@
 1. When you have collected enough points, use  `/ostereier shop` to open the ostereier-shop, and buy some items there. You always can return the items and get the points back.
 1. End the game with `/ostereier game stop`
 
+# What next?
+## Customizing the design
+Have a look at the [[Eggs]] and [[Templates]] files and configure your own eggs there. Then look at [[Offers]] to create your own offers for the shop.
+
+## Preparing for production
+If you are planning to use this plugin in a production environment with a lot of real players, you should consider to integrate ostereier in you economy system. Please see [[Economy]] and [[Currencies]] for more information.
+
+## Additional langauages
+This plugin was written by german speaking people. So ostereier is deliverd with german and english messages. If you come from another county and want to localize ostereier to your own language, have a look at the [[Multilanguage]] chapter and adjust the [[messages]] and [[currencies]] files.
+
