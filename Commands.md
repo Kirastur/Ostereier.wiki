@@ -7,7 +7,7 @@ Eggs are grouped into templates to have a predefined set of eggs with different 
 ### /ostereier game start|stop|auto
 After you have placed the eggs on the map, you can start the game to let other players to collect the eggs. See [[Bunny]] and [Templates]] for the calculation rules. You can start and stop the game independently for the different worlds (see `osteradmin` below).
 
-The parameter "auto" checks the [[Calendar]] to manually start or stop the game according to the calendar rules. If the world is not listed in the calendar configuration, the current state will not change.
+The parameter "auto" checks the current time and the [[Calendar]] to manually start or stop the game according to the calendar rules. If the world is not listed in the calendar configuration, the current state will not change.
 
 ### /ostereier shop
 After the players have collected some eggs and were arwared with points, they can open the shop to trade in their points to predefined [[Offers]]. The shop is so designed that the players they can sell their bought items back and get the full points credited.
@@ -26,12 +26,27 @@ List the actions the current player has the permisison for.
 
 ***
 
-	EDITORSTART("editorstart", WORLDS),
-	EDITORSTOP("editorstop", NONE),
-	GAMESTART("gamestart", WORLDS),
-	GAMESTOP("gamestop", WORLDS),
-	GAMEAUTO("gameauto", WORLDS),
-	GAMEAUTOALL("gameautoall", NONE),
+### /osteradmin editorstart _world_
+Start the editor in the given world.
+
+### /osteradmin editorstop
+Stop the editor. Same as `/ostereier editor stop`
+
+### /osteradmin gamestart _world_
+Start the game in the given world.
+
+### /osteradmin gamestop _world_
+Stop the game in the given world.
+
+### /osteradmin gameauto _world_
+Start or stop the game in the given world accoring to the current time and the calendar setting. If the world is not listed in the calendar configuration, the current state will not change.
+
+### /osteradmin gameautoall
+Start or stop the game in all worlds accoring to the current time and the calendar setting. If the world is not listed in the calendar configuration, the current state will not change.
+
+### /osteradmin shop _player_
+Open the shop for the given player.
+
 	SHOP("shop", PLAYER),
 	INFO("info", NONE),
 	RELOAD("reload", NONE),
