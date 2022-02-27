@@ -1,5 +1,6 @@
 * [[Überblick]]
 * [[Erste Schritte]]
+* [[Permissions]]
 * [[Configuration]]
 > * [[Startup]]
 > * [[Editor]]
