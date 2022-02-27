@@ -7,7 +7,7 @@ The plugin arranges an easter egg hunt on your Minecraft server.
 * **Collecting**: Players can collect the eggs and get points for doing so.
 * **Economy**: Persistent score management with connection to 3rd party economy providers.
 * **Scoreboard**: Display the collected eggs and points to the player as a scoreboard.
-* **Shop**: The player can use the collected points to buy items in the integrated shop.
+* **Shop**: The player can use the collected points to buy items at the integrated shop.
 * **Calendar**: The Easter egg event can be started and stopped at a certain time of the year via the calendar.
 
 ### Highlights
