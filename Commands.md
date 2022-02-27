@@ -1,0 +1,21 @@
+### /ostereier game start|stop
+Start or stop the ostereier-editor in the world you are currently in. In the Editor you can place the eggs onto spawnpoints. Later in the Game the eggs will spawn at these locations. See [[Bunny]].
+
+### /ostereier template _Templatename_
+Eggs are grouped into templates to have a predefined set of eggs with different probabilities. See [[Templates]] to get more information about the calculations. You define [[Eggs]] and [[Templates]] in the configuration file. The command here is to switch between different templates inside the Editor.
+
+### /ostereier game start|stop|auto
+After you have placed the eggs on the map, you can start the game to let other players to collect the eggs. See [[Bunny]] and [Templates]] for the calculation rules. You can start and stop the game independently for the different worlds.
+
+The parameter "auto" checks the [[Calendar]] to manually start or stop the game according to the calendar rules. If the world is not listed in the calendar configuration, the current state will not change
+
+### /ostereier shop
+After the players have collected some eggs and were arwared with points, they can open the shop to trade in their points to predefined [[Offers]]. The shop shop is so designed that the players they can sell their bought items back and get the full points credited.
+
+
+	GAME("game", STARTSTOPAUTO),
+	SHOP("shop", NONE),
+	LIST("list", CONFIG),
+	INFO("info", NONE),
+	RELOAD("reload", NONE),
+	HELP("help", NONE);
