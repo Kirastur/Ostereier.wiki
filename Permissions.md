@@ -41,7 +41,7 @@ _Default: op_
 
 can use the `/ostereier reload` command to reload the configuration.
 
-# Subsystem permission 
+# Subsystem permissions
    
 ## ostereier.editor
 _Default: op_
@@ -56,7 +56,7 @@ Is allowed to collect eggs in Game-Mode.
 ## ostereier.shop
 _Default: true_
 
-Can use the shop to buy items for their collected egg points.
+Can use the shop to spend the collected egg points on items.
     
 ## ostereier.admin
 _Default: op_
@@ -66,14 +66,13 @@ Can use the `/osteradmin` command resp. the `/easteradmin` alias. There are no f
 ## ostereier.notify
 _Default: op_
 
-Receives notofications about alarms and errors from the ostereier plugin.
+Receives notifications about alarms and errors from the ostereier plugin.
 
 # Groupings
 
-  
-  ostereier.command.*:
-    description: "Darf alle /ostereier Funktionen aufrufren"
-    default: false
+## ostereier.command.*
+_Default: false_
+
     children:
       ostereier.command: true
       ostereier.command.editor: true
@@ -84,9 +83,9 @@ Receives notofications about alarms and errors from the ostereier plugin.
       ostereier.command.info: true
       ostereier.command.reload: true
 
-  ostereier.*:
-    description: "Darf Ostereier Game Master sein"
-    default: false
+##  ostereier.*
+_Default: false_
+
     children:
       ostereier.command.*: true
       ostereier.editor: true
@@ -94,4 +93,3 @@ Receives notofications about alarms and errors from the ostereier plugin.
       ostereier.shop: true
       ostereier.admn: true
       ostereier.notify: true
-      
