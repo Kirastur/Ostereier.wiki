@@ -1,7 +1,7 @@
 # Overview
 This plugin has two different score systems. First a game internal temporal scoring, which counts the collected eggs during a running game. And 2nd a permanent score system to save scores across player sessions, gaming worlds, and calender schedules. This permanent system is called [[EconomyProvider]]. You have the option to use the internal storage mechanismn of this plugin, or you can use an external economy system like [TheNewEconomy](https://www.spigotmc.org/resources/the-new-economy.7805/).
 
-# Parameters in the section "game
+# Parameters in the section "economy"
 ## economyProvider
     economyProvider: <See list below>
 _Default: INTERNAL_
