@@ -47,8 +47,14 @@ Start or stop the game in all worlds accoring to the current time and the calend
 ### /osteradmin shop _player_
 Open the shop for the given player.
 
+### /ostereier shopnearest
+Open the shop for the nearest player. Usefull e.g. if you place this command into a _command block_.
+
 ### /osteradmin info
 Print some realtime-statistics. Same as `/ostereier info`
+
+### /osteradmin checkworld _world_
+Checks the given world for orphant eggs and remove them. An egg could be orphant e.g. if the server crashed during the game so the plugin had no chance to remove the eggs from the map before server shut down.
 
 ### /osteradmin reload
 Reload the configuration. Same as `/ostereier reload`
