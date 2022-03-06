@@ -24,3 +24,6 @@ This plugin was written by german speaking people. So ostereier is deliverd with
 ## Use ostereier in you own plugin
 The plugin is designed as an all-in-one solution with editor, game, economy, shop and calendar. But if you think this is not enough to fulfill you need, you should look at our [[API]] with more than 50 function and more than 10 different events.
 
+# Repair
+If the server has crashed while there are eggs on the map, you can remove them using the `/osteradmin checkWorld World` command to execute a sanity check. This removes all eastereggs not assigned to the curren plugin-instance (editor and game).
+
