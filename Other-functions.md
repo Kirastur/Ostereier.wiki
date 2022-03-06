@@ -3,6 +3,11 @@
     public void reload(CommandSender initiator) throws OstereierException
 Reloads all parts of the configuration.
 
+# Sanity Check
+### sanityCheck
+    public int sanityCheck(CommandSender initiator, World world)
+Remove orphant eggs (eastereggs without a link to the current plugin, e.g. in because of a server crash).
+
 # Status
 ### isDisabled
     public boolean isDisabled()
