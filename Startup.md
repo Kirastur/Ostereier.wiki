@@ -16,3 +16,8 @@ In normal gamemode, the location of each egg is bound to a  specific world. So a
 _Default: false_
 
 In normal operation mode the Ostereier plugin initialize the Java objects on startup and register itself for the API. If you are an advanced software developer and and want to build you own Java objects on top of Ostereier, you neeed a custom [[Orchestrator]]. Since only one orchestrator can register ifself as an API, you must inhibit the out-of-the-box orchestrator to do this. This is controlled by setting the passiveMode.
+
+## initialSanityCheckDelay
+_Default: 10_
+
+The sanity check removes orphaned eggs (e.g. from a server crash). This check can run a few seconds after the server start, when the initial world loading has finished. Here you can set the start delay for this one-time-check. Set this to "0" if you wand to disable the ckeck. The delay is given in seconds.
