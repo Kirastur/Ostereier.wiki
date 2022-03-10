@@ -1,7 +1,7 @@
 # Overview
 The sanity check removes orphaned eggs (e.g. from a server crash). This is the same as the _initialSanityCheckDelay_, except the check here is executed periodically, and not one-time at server start.
 
-# Parameters in section "sanity"
+# Parameters in the section "sanity"
 ### enablePeriodicSanityCheck
     enablePeriodicSanityCheck: true|false
 _Default: true_
