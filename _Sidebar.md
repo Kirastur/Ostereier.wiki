@@ -10,6 +10,7 @@
 > * [[Economy]]
 > * [[Scoreboard]]
 > * [[Calendar]]
+> * [[Sanity]]
 * [[Files]]
 > * [[Eggs]]
 > * [[Templates]]
