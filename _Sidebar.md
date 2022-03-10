@@ -11,6 +11,7 @@
 > * [[Scoreboard]]
 > * [[Calendar]]
 > * [[Sanity]]
+> * [[NPC]]
 * [[Files]]
 > * [[Eggs]]
 > * [[Templates]]
