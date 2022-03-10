@@ -25,12 +25,11 @@ For the next versions of Ostereier we are planning the following features:
 * Improve compatibility with WorldGuard
 * Placeholder API integration (PAPI)
 * Rewrite the lore for Items bought from the Ostereier-Shop if the player changes his language
-* Optimize admin notifications
 * Supress the name of the template in the editor status bar if only one template is defined
 * "CancelWithReason" for Events
 * Permission for Templates (Editor-Mode)
 * MYSQL Database for design-elemets and internal score storage
+* Better statistics (realtime and historic)
 * Add animals as egghuntable objects
-* Open the shop by talking to an disguised NPC
 * Consumable items (items gives the player a permanent permission or add him to a LuckPerms group)
 * More economy provider (please give us a hint which provider you neeed)
