@@ -15,6 +15,9 @@ This can be disabled in plugins/bstats/config.yml. Please see https://bStats.org
 ## Support
 For support please contact us at discord https://discord.gg/MBJjqUHQHR
 
+## Homepage
+https://www.spigotmc.org/resources/ostereier.100347
+
 ## What next?
 For the next versions of Ostereier we are planning the following features:
 
