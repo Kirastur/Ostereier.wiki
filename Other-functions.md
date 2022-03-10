@@ -1,12 +1,12 @@
 # Reload
 ### reload(CommandSender initiator)
     public void reload(CommandSender initiator) throws OstereierException
-Reloads all parts of the configuration.
+Reloads all parts of the configuration. The _initiator_ is only used for the admin notifications.
 
 # Sanity Check
-### sanityCheck
-    public int sanityCheck(CommandSender initiator, World world)
-Remove orphant eggs (eastereggs without a link to the current plugin, e.g. in because of a server crash).
+### performSanityCheck
+    public int performSanityCheck(CommandSender initiator, World world)
+Remove orphant eggs (eastereggs without a link to the current plugin, e.g. in because of a server crash). The _initiator_ is only used for the admin notifications.
 
 # Status
 ### isDisabled
