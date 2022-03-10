@@ -37,15 +37,15 @@ An exception is thrown if it's not possible to place the egg at the desired posi
 Handles the action that must be performed when a player wants to remove an egg (e.g. by clicking the right mouse button). This function respects that the egg itself is not clickable so it looks for an egg placed in line of sight, and so on...
 
 ### enterEditorMode 
-    public void enterEditorMode(World world) throws OstereierException
-    public void enterEditorMode(World world, ConfigTemplate initialTemplate, boolean isHidden) throws OstereierException
-Start the editor in the given world. All players having the _ostereier.editor_ permission can place eggs in this world now. The editor can only be active in one world at the same time.
+    public void enterEditorMode(CommandSender initiator, World world) throws OstereierException
+    public void enterEditorMode(CommandSender initiator, World world, ConfigTemplate initialTemplate, boolean isHidden) throws OstereierException
+Start the editor in the given world. All players having the _ostereier.editor_ permission can place eggs in this world now. The editor can only be active in one world at the same time. The _initiator_ is only used for the admin notifications.
 
 You can optional set a template at start. If no template is given, the last selected template (or the default template) is used. If you set the `isHidden` Flag, the three modules _display_, _statusbar_ and _listener_ are not active, so you can use the editor in a silent way where you can place and remove eggs only using the API-functions (without player's notice). 
 
 ### leaveEditorMode
-    public void leaveEditorMode() throws OstereierException
-Stop the editor.
+    public void leaveEditorMode(CommandSender initiator) throws OstereierException
+Stop the editor. The _initiator_ is only used for the admin notifications.
 
 ### refreshEditorEggs
     public void refreshEditorEggs() throws OstereierException
