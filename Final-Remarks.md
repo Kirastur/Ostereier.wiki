@@ -31,5 +31,6 @@ For the next versions of Ostereier we are planning the following features:
 * MYSQL Database for design-elemets and internal score storage
 * Better statistics (realtime and historic)
 * Add animals as egghuntable objects
+* Use heads as egghuntable objects
 * Consumable items (items gives the player a permanent permission or add him to a LuckPerms group)
 * More economy provider (please give us a hint which provider you neeed)
