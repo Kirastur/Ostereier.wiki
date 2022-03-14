@@ -44,6 +44,7 @@
 > * [[OstereierShopFindOfferEvent]]
 > * [[OstereierPlayerBuyItemEvent]]
 > * [[OstereierPlayerSellItemEvent]]
+> * [[OstereierStaticticEvent]]
 * [[Advanced Topics]]
 > * [[Coordinate]]
 > * [[Bunny Mathematics]]
