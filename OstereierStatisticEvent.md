@@ -24,6 +24,22 @@ Get a list of all detatil data which must be processed. You can rely that the sa
 
 So there can be circumstances that for the same world and interval two events are sent (with different data), e.g. if in the same interval a game starts, stopps and then starts again.
 
+## getWorlds()
+    public Set<World> getWorlds()
+Get a list of worlds the _getCollectDetails_ has data from.
+
+## getSegmentSize
+    public int getSegmentSize(World world)
+Get the duration the data are collected for the given world. If the game was already running before the interval-start and is still running when the interval ends, the value is exact the size of the interval (in seconds). But if the game was started or stopped in the middle of the interval, the segmentSize is only this part of the interval where the game was active. So this value can be used for "average"-calculations.
+
+## getAggregates()
+    public List<AggregatedEntry> getAggregates()
+The plugin has a build-in default aggregation. This event is send after the default aggregation has finished. So you can use this event to collect the aggregation results and store it in a place where the plugin has no dicrect connector for. (Note: this event is sent evcen if the _statisticProvider_ is NONE).
+
+
+
+
+
 
 
 
