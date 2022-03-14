@@ -34,7 +34,7 @@ Get the duration the data are collected for the given world. If the game was alr
 
 ## getAggregates()
     public List<AggregatedEntry> getAggregates()
-The plugin has a build-in default aggregation. This event is send after the default aggregation has finished. So you can use this event to collect the aggregation results and store it in a place where the plugin has no dicrect connector for. (Note: This event is sent evcen if the _statisticProvider_ is NONE).
+The plugin has a build-in default aggregation. This event is send after the default aggregation has finished. So you can use this event to collect the aggregation results and store it in a place where the plugin has no dicrect connector for. (Note: This event is sent even if the _statisticProvider_ is NONE).
 
 
 
