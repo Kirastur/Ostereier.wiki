@@ -11,7 +11,7 @@ Please see [[Reporting]] for more information.
 # Statistical
 Every time a player picks up an egg, a _CollectDetaiEntry_ Record is created and stored in memory. Wenn an interval has finished or a game has stopped, these detail data are summarized to inverval-based aggregated data. The plugin has a build-in default aggregation, but you can build you own aggregation build on the dimensions you want. To do this, you can listen to this event and setup your own summarization algorithm.
 
-# OstereierStaticticalEvent Class
+# OstereierStatisticEvent Class
 ## getIntervalStart
     public LocalDateTime getIntervalStart()
 Returns the startpoint of the aggregation interval. This is not the occurence of the first collect. A game can be started in the middle of an interval, but even in this case, you get the startpoint of the global interval (see _getSegmentSize_). It is guaranteed that you don't get detail data from before interval start.
@@ -26,7 +26,7 @@ So there can be circumstances that for the same world and interval two events ar
 
 ## getWorlds
     public Set<World> getWorlds()
-Get a list of worlds the _getCollectDetails_ has data from.
+Get a list of worlds the _getCollectDetails_ list has data from.
 
 ## getSegmentSize
     public int getSegmentSize(World world)
@@ -34,7 +34,23 @@ Get the duration the data are collected for the given world. If the game was alr
 
 ## getAggregates
     public List<AggregatedEntry> getAggregates()
-The plugin has a build-in default aggregation. This event is send after the default aggregation has finished. So you can use this event to collect the aggregation results and store it in a place where the plugin has no dicrect connector for. (Note: This event is sent even if the _statisticProvider_ is NONE).
+The plugin has a build-in default aggregation. This event is send after the default aggregation has finished. So you can use this event to collect the aggregation results and store it in a place where the plugin has no dicrect connector for. (Note: This event is sent even if the _statisticOutputProvider_ is NONE).
+
+## CollectDetailEntry Record
+This record contains all detail information about one specific egg collect.
+
+    public record CollectDetailEntry(LocalDateTime timestamp,
+                                     World world,
+                                     Coordinate coordinate,
+                                     ConfigEgg egg,
+                                     int rewardAmount,
+                                     String rewardCurrency,
+                                     OfflinePlayer player)
+
+
+
+
+
 
 
 
