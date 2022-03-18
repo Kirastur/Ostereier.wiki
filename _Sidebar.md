@@ -9,6 +9,7 @@
 > * [[Game]]
 > * [[Economy]]
 > * [[Scoreboard]]
+> * [[Statistic]]
 > * [[Calendar]]
 > * [[Sanity]]
 > * [[NPC]]
