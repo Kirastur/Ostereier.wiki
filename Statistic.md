@@ -27,6 +27,13 @@ The "eggs collected" is the number of eggs which are collected by the players. I
 
 "Active Player" are the number of different players who have colleced at least one egg during the interval.
 
+# Output
+The normal output for the aggregated data is to write them into a file. The files are located in the subdirectoy _statistic_ inside the plugin's config directory. The system creates a new file for each day. The output format is CSV which means eachs line is one aggregation, and all values are separated by ";". So it's simple to import the data into you spreadsheed software, e.g. Excel. For the order of the data see "Cure definition" above.
+
+The plugin does not delete old files, so it is you job to purge this directory on a regular base.
+
+
+
 
 
 
