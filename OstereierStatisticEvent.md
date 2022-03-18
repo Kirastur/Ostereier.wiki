@@ -6,7 +6,7 @@ This plugin has three different reporting systems.
 2. Historical reporting using an [[EconomyProvider]]
 3. Statistical reporting
 
-Please see [[Reporting]] for more information.
+Please see [[Statistic Package]] for more information.
 
 # Statistical
 Every time a player picks up an egg, a _CollectDetaiEntry_ Record is created and stored in memory. Wenn an interval has finished or a game has stopped, these detail data are summarized to inverval-based aggregated data. The plugin has a build-in default aggregation, but you can build you own aggregation build on the dimensions you want. To do this, you can listen to this event and setup your own summarization algorithm.
