@@ -39,12 +39,5 @@ An new line is written to the output file in the folling circumstances
 
 So it can be happen that you have two entries wth the same combination of dimensions (e.g. a game starts, stops, and start again in the same interval). If you want to import the data from the file into the database, you cannot use an unique index on the dimensions.
 
-
-
-
-
-
-
-
-
-
+# Customizing of the aggregation
+If you want to setup your own aggregation, you must listen to the [[OstereierStatisticEvent]]. This event contains the detail data for each colleced egg in the aggregation interval.
