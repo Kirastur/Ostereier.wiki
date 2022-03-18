@@ -51,6 +51,7 @@
 > * [[GameEgg]]
 > * [[DisplayEgg]]
 > * [[EconomyProvider]]
+> * [[Statistic Package]]
 > * [[ItemSeal]]
 > * [[Multilanguage]]
 > * [[Multiworld]]
