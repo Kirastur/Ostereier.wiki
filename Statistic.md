@@ -23,7 +23,7 @@ If the game starts before 9:00 AM and ends after 9:05 AM, the eggs can be collec
 ## Aggregated values
 The "eggs collected" is the number of eggs which are collected by the players. If you use a design with for example two different egg types ("DemoEgg1" and "DemoEgg2"), you get two different interval data rows (one line for each egg type). 
 
-"Rewards given" are the points rewarded to the player for collecting the egg"
+"Rewards given" are the points rewarded to all players for collecting the eggs.
 
 "Active Player" are the number of different players who have colleced at least one egg during the interval.
 
