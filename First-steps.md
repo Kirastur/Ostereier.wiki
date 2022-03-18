@@ -21,6 +21,13 @@ If you are planning to use this plugin in a production environment with a lot of
 ## Additional langauages
 This plugin was written by german speaking people. So ostereier is deliverd with german and english messages. If you come from another county and want to localize ostereier to your own language, have a look at the [[Multilanguage]] chapter and adjust the [[messages]] and [[currencies]] files.
 
+## Reporting
+This plugin has three different reporting systems:
+
+* In-Game realtime reporting
+* Historical reporting using an EconomyProvider (see [[Economy]] and [[Scoreboard]])
+* Statistical reporting (see [[Statistic]] and [[Statistic Package]])
+
 ## Use ostereier in you own plugin
 The plugin is designed as an all-in-one solution with editor, game, economy, shop and calendar. But if you think this is not enough to fulfill you need, you should look at our [[API]] with more than 50 function and more than 10 different events.
 
