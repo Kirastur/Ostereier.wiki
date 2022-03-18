@@ -1,6 +1,8 @@
 # Overview
 The plugin collects statistical data how many eggs are collected, how much players are involved and what they have earned. For this the plugin collects the detail data about each collected agg and summarize them to intervals.
 
+The statictic package is disabled by default. You can enable it in the plugin configuration.
+
 # Default aggregation
 ## Cube definition
 The default aggregation alorithm uses the following selection criterias ("Dimensions"):
