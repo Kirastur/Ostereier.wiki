@@ -32,6 +32,15 @@ The normal output for the aggregated data is to write them into a file. The file
 
 The plugin does not delete old files, so it is you job to purge this directory on a regular base.
 
+# Special handling
+An new line is written to the output file in the folling circumstances
+* An interval has finished and a new interval starts
+* A game has ended (then the data ware wirtten instatnly and the system is not waiting for the end of the interval to calculate them)
+
+So it can be happen that you have two entries wth the same combination of dimensions (e.g. a game starts, stops, and start again in the same interval). If you want to import the data from the file into the database, you cannot use an unique index on the dimensions.
+
+
+
 
 
 
