@@ -15,7 +15,11 @@ For each combination of these criterias it summarize the following values:
 * Rewards given
 * Active players
 
-## Segment size
+## Interval size and Segment size
+The default size of an interval is 5 minutes (you can change this in the config). The first interval always starts at minute 0, for example 9:00 AM. This interval runs 5 minutes until 9:05 pm when the next interval starts and so on. So for the 9:00 AM interval all aggs are counted which are collected between 9:00 AM and 9:05 AM.
+
+If the game starts before 9:00 AM and ends after 9:05 AM, the eggs can be collected during the whole interval. But if the game starts at 09:03 AM, the players can only collect the egs for 2 minutes, not 5. If you now try to calculate an average, you cannot use the interval size as basis. For this you can use the segment size. The Segment size counts the seconds the game is active in this interval. If the game starts before intervalstart and ends after the interval has ended, the segment size is equal the interval size (5 min = 300 seconds). But if like in our example the game has started at 9:03 PM, the segment size is 120 (2 min).
+
 
 
 
