@@ -20,6 +20,13 @@ The default size of an interval is 5 minutes (you can change this in the config)
 
 If the game starts before 9:00 AM and ends after 9:05 AM, the eggs can be collected during the whole interval. But if the game starts at 09:03 AM, the players can only collect the egs for 2 minutes, not 5. If you now try to calculate an average, you cannot use the interval size as basis. For this you can use the segment size. The Segment size counts the seconds the game is active in this interval. If the game starts before intervalstart and ends after the interval has ended, the segment size is equal the interval size (5 min = 300 seconds). But if like in our example the game has started at 9:03 PM, the segment size is 120 (2 min).
 
+## Aggregated values
+The "eggs collected" is the number of eggs which are collected by the players. If you use a design with for example two different egg types ("DemoEgg1" and "DemoEgg2"), you get two different interval data rows (one line for each egg type). 
+
+"Rewards given" are the points rewarded to the player for collecting the egg"
+
+"Active Player" are the number of different players who have colleced at least one egg during the interval.
+
 
 
 
