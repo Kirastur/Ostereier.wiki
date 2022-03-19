@@ -20,15 +20,15 @@ Get an immutable list of all eggs placed in the given world. (Eggs which are alr
 
 ### getPlayerScores
     public List<PlayerScore> getPlayerScores(World world)
-Get the nonpermanent score of a player. The score is reset if the game ends. You can use the [[EconomyProvider]] to get the permanent score.
+Get the nonpermanent (realtime) score of a player. The score is reset if the game ends. You can use the [[EconomyProvider]] to get the permanent score.
 
 ### startGame
     public void startGame(CommandSender initiator, World world) throws OstereierException
 Start the game in the given world. An exception is thown if the start is not possible, e.g. because the Editor-Mode is active. The _initiator_ is only used for the admin notifications.
 
 ### stopGame
-    public void stopGame(CommandSender initiator, World world)
-End the game in the given world. The _initiator_ is only used for the admin notifications.
+    public boolean stopGame(CommandSender initiator, World world)
+End the game in the given world. The _initiator_ is only used for the admin notifications. Returns true if the given world has an active gane which was endeed, and false if there was no game to stop.
 
 ### playerClickToCollect
     public boolean playerClickToCollect(Player player, Location clickLocation, BlockFace blockFace) throws OstereierException
