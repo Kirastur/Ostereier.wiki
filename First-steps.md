@@ -11,6 +11,8 @@
 1. When you have collected enough points, use  `/ostereier shop` to open the ostereier-shop, and buy some items there. You always can return the items and get the points back.
 1. End the game with `/ostereier game stop`
 
+**Note:** you can use the english word `/eastereggs` as well.
+
 # What next?
 ## Customizing the design
 Have a look at the [[Eggs]] and [[Templates]] files and configure your own eggs there. Then look at [[Offers]] to create your own offers for the shop.
