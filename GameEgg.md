@@ -16,7 +16,7 @@ Must return the ConfigEgg object associated with this GameEgg. Each GameEgg need
 
 ### getUUID
     public UUID getUUID();
-Some eggs can move around (perhaps you will implement an animal as egg), so we need an mechanismn to identify an element as GameEgg. You _can_ use persistent data and write a UUID to the element, but if you have e.g. a block which cannot carry a persistent data, the [[Display Egg]] needs another way.
+Some eggs can move around (perhaps you will implement an animal as egg), so we need an mechanismn to identify an element as GameEgg. You _can_ use persistent data and write a UUID to the element, but if you have e.g. a block which cannot carry a persistent data, the [[DisplayEgg]] needs another way.
 
 ### setGameHelper
     public void setGameHelper(GameHelper gameHelper);
