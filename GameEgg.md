@@ -99,9 +99,9 @@ Send a OstereierEggPickupEvent, so external plugins can react to the collect.
     public void sendEggCancelEvent(ConfigEgg configEgg)
 Send a OstereierEggCancelEvent, so external plugins can react to the removal.
 
-### rewardPlayer
-    public void rewardPlayer(GameEgg gameEgg, Player player) throws OstereierException
-Rewards the player with the points given in the GameEggs _ConfigEgg_. You must use `this` as first parameter, because the Helper is not aware of the GameEgg he is associated with.
+### scorePlayerEggCollect
+    public void scorePlayerEggCollect(Player player, GameEgg gameEgg) throws OstereierException
+Rewards the player with the points given in the GameEggs _ConfigEgg_. You must use `this` as the second parameter, because the Helper is not aware of the GameEgg he is associated with. Also updates statistic, scoreboard etc.
 
 # public abstract class GameEggSimple implements GameEgg
 To help you dealing with the _GameEgg_ interface and the _GameHelper_ object we have build a simple class binding them together. You don't need to setup basic stuff again and can focus on the business logic.
@@ -135,7 +135,7 @@ The follwing functions are straightforward calling the corresponding _GameHelper
     protected void playSound(Sound sound)
     protected boolean sendEggPickupEvent(Player player)
     protected void sendEggCancelEvent()
-    protected void rewardPlayer(Player player) throws OstereierException
+    protected void scorePlayerEggCollect(Player player) throws OstereierException
 
 ### GameEggSimple _Constructor_
     protected GameEggSimple(ConfigEgg configEgg)
