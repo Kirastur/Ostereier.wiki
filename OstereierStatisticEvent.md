@@ -1,5 +1,3 @@
-**_This event is new in Version 1.3_**
-
 # Overview
 This plugin has three different reporting systems.
 1. In-Game realtime reporting
