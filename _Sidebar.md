@@ -23,6 +23,7 @@
 > * [[Messages]]
 * [[Integrations]]
 > * [[PlaceholderAPI]]
+> * [[TheNewEconomy]]
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
