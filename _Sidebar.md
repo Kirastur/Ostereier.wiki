@@ -21,6 +21,7 @@
 > * [[Offers]]
 > * [[Playerscores]]
 > * [[Messages]]
+* [[Integrations]]
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
