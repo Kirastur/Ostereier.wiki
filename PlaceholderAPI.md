@@ -22,4 +22,4 @@ Get the number of eggs the given player has collected during the current game. T
 
 As a result the number of collected is printed.
 
-**Note:** The number of colleced eggs is player-specific. With the parameter "me" you stated that you want the number of collected eggs for the player who is executing the command. You can of cause enter a dedicated playername instead.
+**Note:** The number of colleced eggs is player-specific. With the parameter "me" you stated that you want the number of collected eggs for the player who is executing the command. You can of course enter a dedicated playername instead.
