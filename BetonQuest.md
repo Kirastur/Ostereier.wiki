@@ -36,11 +36,11 @@ No we change it to
 
 If you are using citizens and have still not setup the innkeeper, do so by entering `/npc create innkeeper`. If the innkeeper is not your first NPC, you must change the ID in BetonQuest's _main.yml_. Then login with your player, talk to the NPC and get the wood quest.
 
-If you are not able to start the quest by talking to the innkeeper, you can assign the objective manually to the player by entering `/q objectives <Playername> add wood`.
+If you are not able to start the quest by talking to the innkeeper, you can assign the objective manually to the player by entering `/q objective <Playername> add wood`.
 
 Afther you have assigned the objective, start the ostereier-game and collect the needed eggs. You receive a meessage from BetonQuest when you have fulfilled the objective.
 
-Note: You can reset the objective by entering `/q objectives <Playername> del wood`.
+Note: You can reset the objective by entering `/q objective <Playername> del wood`.
 
 As a next step you can adjust the innkeeper's dialog to get a more realistic feeling.
 
