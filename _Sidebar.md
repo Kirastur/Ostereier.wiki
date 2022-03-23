@@ -24,6 +24,7 @@
 * [[Integrations]]
 > * [[PlaceholderAPI]]
 > * [[TheNewEconomy]]
+> * [[Vault]]
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
