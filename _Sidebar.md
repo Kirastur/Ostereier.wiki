@@ -26,6 +26,7 @@
 > * [[TheNewEconomy]]
 > * [[Vault]]
 > * [[BetonQuest]]
+> * [[Citizens]]
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
