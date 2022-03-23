@@ -25,6 +25,7 @@
 > * [[PlaceholderAPI]]
 > * [[TheNewEconomy]]
 > * [[Vault]]
+> * [[BetonQuest]]
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
