@@ -1,4 +1,4 @@
-This feature is new in Release 1.4
+**This feature is new in Release 1.4**
 
 # Overview
 BetonQuest ist a questing system for role play servers.
@@ -15,7 +15,7 @@ BetonQuest is currently making a fundamental change to their API. Therefore we c
 Please write us on discord if you have any issues with other BetonQuest versions (see [[Final Remarks]]).
 
 # Features
-Objective defines the "goal" the player must reach to trigger an event. Well-known objectives are "block" (break some blocks) or "interact" (interact with an entity) or "location" (reach a location). We added a new objective "ostereier". 
+_Objective_ defines the "goal" the player must reach to trigger an _event_. Well-known objectives are "block" (break some blocks) or "interact" (interact with an entity) or "location" (reach a location). We added a new objective "ostereier". 
 ## Ostereier objective
 To complete this objective the player must collect the specified amount of eggs. The first argument is the amount. It must be a positive integer value. All eggs the player collects are counted. You can also use the _notify_ keyword to display messages to the player each time he updates amount of eggs, optionally with the notification interval after colon.
 
