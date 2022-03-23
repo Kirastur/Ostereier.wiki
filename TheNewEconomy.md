@@ -19,10 +19,19 @@ Then you must declare the additional currencies. Goto the _TheNewEconomy_ plugin
 * Set _Options.Default_ to _false_, because this should not be the default currency of the system.
 * Set _Options.Global_ to _true_, because the currency should not be bound to a specific world.
 * Set _Options.Type_ to _"virtual"_, because the currency has no physical expression.
+* Set _Options.Balance_ to _0.0_, because at start the player should not have any eggs or rewards.
 
 As next step make a copy of the "USD" directory and rename it to the name of the new currency, in our example "Eastereggs". 
 
-If yu are using the Demo-Eggs, you need to repeat this steps for the other currencies "Easterpoints" and "Dragonpoints" as well.
+If you are using the Demo-Eggs, you need to repeat this steps for the other currencies "Easterpoints" and "Dragonpoints" as well.
+
+# Specials
+Besides to the rewards, the number of collected eggs is also stored in TNE. For this, a special currency is defined. The default is "Eastereggs", but you can change it in the [[Economy]] configuration secion.
+
+# Using TNE
+You are allowed to access the money with other plugins. They are not ostereier-exclusive. So if you don't like the shop we have implemented in our ostereier-plugin, you can use a 3rd-party shop system, link it to TNE and price the items there with the Easterpoints currency.
+
+
 
 
 
