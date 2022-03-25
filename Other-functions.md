@@ -13,6 +13,10 @@ Remove orphant eggs (eastereggs without a link to the current plugin, e.g. in be
     public boolean isDisabled()
 Returns _true_ if the orchestrator is already shut down (mostly as part of a server shutdown). In this state you cannot use any API-functions.
 
+### getActiveIntegrations()
+    public Set<String> getActiveIntegrations()
+Returns a list of active integrations into other plugins. An integration is active if the appropriate flag is set in tne [[intrgration]] config section and the plugin was found on the server.
+
 # Text Manager
 ### findText
     public String findText(String name, CommandSender sender)
