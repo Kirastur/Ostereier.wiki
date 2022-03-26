@@ -8,6 +8,8 @@ _Default: false_
 
 Enables the integration. If set to true, you must have  installed citizens on you server, or the plugin start will fail.
 
+**Note:** Beginning with version 1.4, this parameter is no longer avail. Please read the [[Citizens]]-Integration page for more information.
+
 ## npcName
     npcName: Integer or String
 _Default: Osterhase_
