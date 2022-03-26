@@ -16,10 +16,14 @@ Please write us on discord if you have any issues with other BetonQuest versions
 
 # Features
 _Objective_ defines the "goal" the player must reach to trigger an _event_. Well-known objectives are "block" (break some blocks) or "interact" (interact with an entity) or "location" (reach a location). We added a new objective "ostereier". 
+
 ## Ostereier objective
-To complete this objective the player must collect the specified amount of eggs. The first argument is the amount. It must be a positive integer value. All eggs the player collects are counted. You can also use the _notify_ keyword to display messages to the player each time he updates amount of eggs, optionally with the notification interval after colon.
+To complete this objective the player must collect the specified amount of eggs. The first argument is the amount. It must be a positive integer value. All eggs the player collects are counted. You can also use the _notify_ keyword to display messages to the player each time he updates amount of eggs, optionally with the notification interval after colon. You can use the englisch word `eastereggs` instead.
 
 This objective has three properties: _amount_, _left_ and _total_. _amount_ is the amount of eggs already collected, _left_ is the amount of eggs still needed to complete the objective and _total_ is the amount of eggs initially needed.
+
+## Ostereier Notify Message
+If you use the "notfiy" parameter in the _ostereier_ objective, you get an ostereier-specific message. This is customizeable in the ostereier plugin messages.yml file. See the Parameter _BetonQuestEggsToCollect_ there. 
 
 # Example
 Let's asume you have a fresh BetonQuest installation. Togeter with the BetonQuest plugin you get a little demo-quest where you must collect wood for the innkeeper. We will change this quest to collect eastereggs instead.
