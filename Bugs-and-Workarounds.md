@@ -11,3 +11,10 @@ In Adventure-Mode we don't get an event when the player presses the left mouse b
 
 **Note:** Players in adventure-mode can't use the editor. This is by design.
 
+## EssentialsX AntiBuild
+If you use EssentialsX AntiBuild and prohibit interactions, the "You are not permitted to interact with ..." message is displayed when you pickup an egg, 
+because EssentialsX does not check if the event is already cancelled. As a workaround, you can disable the message in EssentialsX config.
+
+## HeliumBalloon
+Sometimes you get an error "There is no egg at this location" if you try to remove a HeliumBalloon egg in Editor mode. You can ignore this message.
+
