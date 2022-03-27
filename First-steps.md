@@ -17,6 +17,8 @@
 ## Customizing the design
 Have a look at the [[Eggs]] and [[Templates]] files and configure your own eggs there. Then look at [[Offers]] to create your own offers for the shop.
 
+**Note:** You can use the demo _template3_ only if you have installed the _HeliumBalloon_ plugin.
+
 ## Preparing for production
 If you are planning to use this plugin in a production environment with a lot of real players, you should consider to integrate ostereier in you economy system. Please see [[Economy]] and [[Currencies]] for more information.
 
