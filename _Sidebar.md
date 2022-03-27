@@ -29,6 +29,7 @@
 > * [[Vault]]
 > * [[BetonQuest]]
 > * [[Citizens]]
+> * [[HeliumBalloon]
 * [[API]]
 > * [[Config Manager]]
 > * [[Editor Manager]]
