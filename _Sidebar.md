@@ -13,6 +13,7 @@
 > * [[Calendar]]
 > * [[Sanity]]
 > * [[NPC]]
+> * [[Integration]]
 * [[Files]]
 > * [[Eggs]]
 > * [[Templates]]
