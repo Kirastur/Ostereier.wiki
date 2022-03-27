@@ -4,6 +4,10 @@ With HeliumBalloon, you can build balloons and let them follow the player like a
 # Limitations
 Ostereier uses only the _Falling Blocks_ from there. You can't use _Living Entites_ as eggs.
 
+Falling Blocks can take no damage, So a left click on a Falling Block has no effect. You must set _editor.swapMouseButtonsForEggs_ to _true_ in the config (this is the default value), so you can use the right-mouse-click for removal.
+
+Furthermore, HeliumBalloons have a delay for about 1 second until they will appear. So don't get impatient after placing an egg in the editor.
+
 # Prerequisits
 1. Install theHeliumBalloon  plugin. See https://www.spigotmc.org/resources/heliumballoon.95902
 2. Verify that the _integration.heliumballoon_ configuration option is set to true in the ostereier's config.yml
