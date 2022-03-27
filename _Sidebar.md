@@ -21,6 +21,7 @@
 > * [[Offers]]
 > * [[Playerscores]]
 > * [[Messages]]
+> * [[Balloons]]
 * [[Integrations]]
 > * [[PlaceholderAPI]]
 > * [[TheNewEconomy]]
