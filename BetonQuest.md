@@ -1,5 +1,3 @@
-**This feature is new in Release 1.4**
-
 # Overview
 BetonQuest ist a questing system for role play servers.
 
