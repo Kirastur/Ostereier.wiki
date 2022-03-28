@@ -28,7 +28,7 @@ This plugin was written by german speaking people. So ostereier is deliverd with
 ## Reporting
 This plugin has three different reporting systems:
 
-* In-Game realtime reporting
+* In-Game realtime reporting (see [[PlaceholderAPI]])
 * Historical reporting using an EconomyProvider (see [[Economy]] and [[Scoreboard]])
 * Statistical reporting (see [[Statistic]] and [[Statistic Package]])
 
