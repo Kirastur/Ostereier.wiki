@@ -1,5 +1,5 @@
 # Overview
-You can open the shop by talking to a NPC. This is done using the 3rd party plugin "citizens". Please see https://www.spigotmc.org/resources/citizens.13811
+You can open the shop by talking to a NPC. This is done using the 3rd party plugin "citizens". Please see [[Citizens]] Integration page.
 
 # Parameters in the section "npc"
 ## enableCitizensIntegration
