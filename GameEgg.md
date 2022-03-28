@@ -68,7 +68,7 @@ Get the world the egg should be placed to. This information is taken from the sp
 Get the [[Coordinate]] the egg shoulkd be placed to. This information is taken from the spawnpoint _location_.
 
 ### drawEgg
-    public void drawEgg(ConfigEgg configEgg)
+    public void drawEgg(ConfigEgg configEgg) throws OstereierException
 Draws the egg in the world. The drawing itself is done by the [[Display Manager]].
 
 ### undrawEgg
