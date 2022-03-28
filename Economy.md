@@ -29,5 +29,5 @@ _Default: : "Eastereggs"_
 Per default only the rewarded points are reported to the economy system. But if yor economy provider supports multiple currencies, here you can define an additional currency in which the collected eggs are reported.
 
 # TheNewEconomy Integration
-To setup TNE, you must set "Core/Currency/Info/Advanced" to "true" in the TNE config.yml and declare each currency as described in the TNE documentation. The currency type should be "virtual".
+To setup TNE, you must set "Core/Currency/Info/Advanced" to "true" in the TNE config.yml and declare each currency as described in the TNE documentation. The currency type should be "virtual". See [[TheNewEconomy]] for an example.
    
