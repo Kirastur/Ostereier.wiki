@@ -30,6 +30,10 @@ If collectable is _false_, a scheduler takes care that no player can pickup the 
      public void undraw();
 Remove the drawn egg from the world map.
 
+### hasEntity
+    public boolean hasEntity(Entity entity);
+Check if the given Minecraft entity is part of this egg.
+
 ### keepAlive
     public void keepAlive();
 This function is called every second. You can use it to reset or trigger some internal counters. Otherwiese ignore.
