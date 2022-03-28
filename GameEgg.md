@@ -130,7 +130,7 @@ The follwing functions are straightforward calling the corresponding _GameHelper
 
     protected ConfigGame getConfigGame()
     protected Bunny getBunny()
-    protected void drawEgg()
+    protected void drawEgg() throws OstereierException
     protected void undrawEgg()
     protected void playSound(Sound sound)
     protected boolean sendEggPickupEvent(Player player)
