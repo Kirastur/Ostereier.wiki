@@ -1,3 +1,7 @@
+**Note**: Instead of `ostereier` and `osteradmin` you can use the english words `eastereggs` and `easteradmin` as well.
+
+***
+
 ### /ostereier game start|stop
 Start or stop the ostereier-editor in the world you are currently in. In the Editor you can place the eggs onto spawnpoints. Later in the Game the eggs will spawn at these locations. See [[Bunny]].
 
