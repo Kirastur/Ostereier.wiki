@@ -29,14 +29,14 @@ First we design a balloon template which contains of a single falling block of m
 
 Please see the [HeliumBalloon Wiki](https://github.com/Kirastur/HeliumBalloon/wiki) for a detail syntax description.
 
-Then we use this template to design a new egg and name it _demo5_:
+Then we use this balloon template to design a new egg and name it _demo5_:
 
     # eggs.yml
     demo5:
        mode: BALLOON
        balloon: demoegg1
 
-The last thing to do is to include this egg into a template:
+The last thing to do is to include this egg into a ostereier template:
 
     # templates.yml
     template3:
