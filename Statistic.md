@@ -1,7 +1,7 @@
 # Overview
 This section deals with the [[Statistic Package]]. The statistic records every single egg pickup and summarizes them to interval based data. You can use the aggregated data to generate various reports, e.g. how many players are collecting how many eggs over the time.
 
-**Note:** The plugin does on deliver the aggregated data, you must use a 3rd party reporting engine for analyzing ond output.
+**Note:** The plugin does only deliver the aggregated data, you must use a 3rd party reporting engine for analyzing ond output.
 
 # Parameters in the section "statistic"
 ## enableStatistic
