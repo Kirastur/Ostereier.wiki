@@ -2,19 +2,12 @@
 You can open the shop by talking to a NPC. This is done using the 3rd party plugin "citizens". Please see [[Citizens]] Integration page.
 
 # Parameters in the section "npc"
-## enableCitizensIntegration
-    enableCitizensIntegration: true|false
-_Default: false_
-
-Enables the integration. If set to true, you must have  installed citizens on you server, or the plugin start will fail.
-
-**Note:** Beginning with version 1.4, this parameter is no longer avail. Please read the [[Citizens]]-Integration page for more information.
 
 ## npcName
     npcName: Integer or String
 _Default: Osterhase_
 
-ID or the name of the NPC. You can define only one NPC here.
+ID or the name of the NPC. You can define only one NPC here. You should delete or comment out this statement if you don't have a NPC vendor.
 
 ## openShopUsingLeftMouseclick
     openShopUsingLeftMouseclick: true|false
