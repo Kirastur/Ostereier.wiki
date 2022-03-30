@@ -12,26 +12,20 @@ The _Name_ is the internal name of the head as it will be used further in the eg
 The _Data_ is the content of the custom head, as it can be taken from polular custom head databases in the internet. It will be handled as String, so you must put it in quotation marks.
 
 # Import from _Minecraft Heads_
-_Mineceaft heads_ is a large database for custom heads. According to their own statements, they have over 40,000 heads in their database. We think you can give them a try
+_Mineceaft heads_ is a large database for custom heads. According to their own statements, they have over 40,000 heads in their database. We think you can give them a try:
 
 [https://minecraft-heads.com/](https://minecraft-heads.com/)
 
 The import is very simple: Search the database until you find a head you like, then select this head with a left-mouse-click. You can now see the datail pane of this head. Now scroll down to the field named "value". Use this String as _data_.
 
 Let's have an example. Goto [Minecraft Heads](https://minecraft-heads.com/) and enter "easter egg" in the search box. Then you will see 200+ eggs. Pick a random Easter egg that you like, for example the "Easter Egg (blue)". This lead you to the property page of this egg, in my example [44346-easter-egg-blue](https://minecraft-heads.com/custom-heads/decoration/44346-easter-egg-blue). Scoll down the page until the bottom. 
-On the second line from the bottom you will find some data named "value".
+On the second line from the bottom you will find some data named "value". This is the information you need.
 
 Now open the _heads.yml_ file in the plugin config directory. We will create new entry there, name it "easter-egg-blue" and attach the data to it:
 
     "rainbow-dice-all-2s": "eyJ0ZXh0dXJlcy[...]"
     "easter-egg-blue" :"eyJ0ZXh0dXJlcy[...]"
 
-Node: In our example, we cut off the rest of the line so that it doesn't get too long. The first characters of the string are always the same for all heads.
+**Note**: In our example, we cut off the rest of the line so that it doesn't get too long. The first characters of the string are always the same for all heads.
 
-Now you can got to the [Eggs] file and use the head there for you eggs definitions.
-
-
-
-
-Select your custom hat, scroll down the page and use the string given als "Value".
-
+Now you can got to the [[Eggs]] file and use the head defined there for you eggs.
