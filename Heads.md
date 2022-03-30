@@ -18,7 +18,19 @@ Mineceaft heads is a large database for custom heads. According to their own sta
 
 The import is very simple: Search the database until you find a head you like, then select this head with a left-mouse-click. You can now see the datail pane of this head. Now scroll down to the field named "value". Use this String as _data_.
 
-Let's have an example. Goto [Minecraft Heads](https://minecraft-heads.com/) and enter "easter egg" in the search box. Then you will see 200+ eggs. Pick a random Easter egg that you like, for example the "Easter Egg (blue)". This lead you to the property page of this egg, in my example [44346-easter-egg-blue](https://minecraft-heads.com/custom-heads/decoration/44346-easter-egg-blue)
+Let's have an example. Goto [Minecraft Heads](https://minecraft-heads.com/) and enter "easter egg" in the search box. Then you will see 200+ eggs. Pick a random Easter egg that you like, for example the "Easter Egg (blue)". This lead you to the property page of this egg, in my example [44346-easter-egg-blue](https://minecraft-heads.com/custom-heads/decoration/44346-easter-egg-blue). Scoll down the page until the bottom. 
+On the second line from the bottom you will find some data named "value".
+
+Now open the _heads.yml_ file in the plugin config directory. We will create new entry there, name it "easter-egg-blue" and attach the data to it:
+
+    "rainbow-dice-all-2s": "eyJ0ZXh0dXJlcy[...]"
+    "easter-egg-blue" :"eyJ0ZXh0dXJlcy[...]"
+
+Node: In our example, we cut off the rest of the line so that it doesn't get too long. The first characters of the string are always the same for all heads.
+
+Now you can got to the [Eggs] file and use the head there for you eggs definitions.
+
+
 
 
 Select your custom hat, scroll down the page and use the string given als "Value".
