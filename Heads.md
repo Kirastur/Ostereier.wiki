@@ -1,13 +1,25 @@
 # Overview
-You can use custom heads as eggs. Both implentations, as items and as block, are possible.
+You can use custom heads as eggs. So you are not limited to the default blocks and items which are contained in standard minecraft. You can go to a public head database, select a head from there and copy its data to the ostereier plugin.
 
-Befor you can use a custom head in your egg definition, you must first declar ethe head in the **heads.yml** file. This file is simplly a list of Name/Value pairs. The Systax is as follows:
+# Syntax definition
+Befor you can use a custom head in your egg definition, you must first declare the head in the **heads.yml** file.  
+This file is simply a list of Name/Value pairs. Each line there contains one head. The Syntax of a head definition is as follows:
 
     <Name>: <Data>
 
 The _Name_ is the internal name of the head as it will be used further in the egg definition. 
 
-The _Data_ is the content of the custom head, as it can be taken from the polular custom head databses in the internet.
+The _Data_ is the content of the custom head, as it can be taken from polular custom head databases in the internet. It will be handled as String, so you must put it in quotation marks.
 
-# Wellknown public custom head data sources
+# Import from _Minecraft Heads_
+Mineceaft heads is a large database for custom heads. According to their own statements, they have over 40,000 heads in their database. We think you can give them a try
+
+[https://minecraft-heads.com/](https://minecraft-heads.com/)
+
+The import is very simple: Search the database until you find a head you like, then select this head with a left-mouse-click. You can now see the datail pane of this head. Now scroll down to the field named "value". Use this String as _data_.
+
+Let's have an example. Goto [Minecraft Heads](https://minecraft-heads.com/) and enter "easter egg" in the search box. Then you will see 200+ eggs. Pick a random Easter egg that you like, for example the "Easter Egg (blue)". This lead you to the property page of this egg, in my example [44346-easter-egg-blue](https://minecraft-heads.com/custom-heads/decoration/44346-easter-egg-blue)
+
+
+Select your custom hat, scroll down the page and use the string given als "Value".
 
