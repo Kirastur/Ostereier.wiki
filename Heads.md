@@ -12,7 +12,7 @@ The _Name_ is the internal name of the head as it will be used further in the eg
 The _Data_ is the content of the custom head, as it can be taken from polular custom head databases in the internet. It will be handled as String, so you must put it in quotation marks.
 
 # Import from _Minecraft Heads_
-Mineceaft heads is a large database for custom heads. According to their own statements, they have over 40,000 heads in their database. We think you can give them a try
+_Mineceaft heads_ is a large database for custom heads. According to their own statements, they have over 40,000 heads in their database. We think you can give them a try
 
 [https://minecraft-heads.com/](https://minecraft-heads.com/)
 
