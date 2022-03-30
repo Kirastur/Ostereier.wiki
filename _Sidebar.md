@@ -23,6 +23,7 @@
 > * [[Playerscores]]
 > * [[Messages]]
 > * [[Balloons]]
+> * [[Heads]]
 * [[Integrations]]
 > * [[PlaceholderAPI]]
 > * [[TheNewEconomy]]
