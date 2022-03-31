@@ -31,5 +31,6 @@ For the next versions of Ostereier we are planning the following features:
 * Add animals as egghuntable objects
 * Use heads as egghuntable objects
 * Consumable items (items gives the player a permanent permission or add him to a LuckPerms group)
+* Player needs a (consumeable / non-consumeable) item to collect the eggs
 * Private eggs (Each player has his own set of eggs he can collect)
 * More economy provider (please give us a hint which provider you neeed)
