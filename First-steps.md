@@ -38,3 +38,10 @@ The plugin is designed as an all-in-one solution with editor, game, economy, sho
 # Repair
 If the server has crashed while there are eggs on the map, you can remove them using the `/osteradmin checkWorld World` command to execute a sanity check. This removes all eastereggs not assigned to the curren plugin-instance (editor and game).
 
+# Limitations
+Therew are some limitations due to the minecraft logic we can't overcome:
+
+1. In Adventure Modus, players can't collect eggs with _left-mouse-click_ method.
+1. Balloons and Blocks can't be collected using the _collect_ method.
+1. In Editor-Mode, Balloons can't be removed with left mouse click. So take care that _editor.swapMouseButtonsForEggs_ is set to _true_.
+
