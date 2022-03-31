@@ -1,7 +1,7 @@
 **_This feature is new in version 1.5_**
 
 # Overview
-You can use custom heads as eggs. So you are not limited to the default blocks and items which are contained in standard minecraft. You can go to a public head database, select a head from there and copy its data to the ostereier plugin.
+You can use custom heads as eggs. So you are not limited to the default blocks and items which are contained in standard minecraft. You can go to a public head database, select a head from there and copy its data to the ostereier plugin. See [[custom heads]] for a conceptional description of this feature.
 
 # Syntax definition
 Befor you can use a custom head in your egg definition, you must first declare the head in the **heads.yml** file.  
