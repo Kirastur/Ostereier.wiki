@@ -25,8 +25,8 @@ On the second line from the bottom you will find some data named "value". This i
 
 Now open the _heads.yml_ file in the plugin config directory. We will create new entry there, name it "easter-egg-blue" and attach the data to it:
 
-    "rainbow-dice-all-2s": "eyJ0ZXh0dXJlcy[...]"
-    "easter-egg-blue" :"eyJ0ZXh0dXJlcy[...]"
+    "rainbow-dice-all-2s": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2UyNGE2N2ZhYTJhOGVmOGZjYmI2ZGI0MTA1N2RiNTUwNzIwYjg4OTlkYzZjZTU5ZTUwOTI5OGNmZDY0MzgwIn19fQ=="
+    "easter-egg-blue" :"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjE1NGJhNDJkMjgyMmY1NjUzNGU3NTU4Mjc4OTJlNDcxOWRlZWYzMjhhYmI1OTU4NGJlNjk2N2YyNWY0OGNiNCJ9fX0="
 
 **Note**: In our example, we cut off the rest of the line so that it doesn't get too long. The first characters of the string are always the same for all heads.
 
