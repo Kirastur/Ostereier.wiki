@@ -18,7 +18,7 @@ Define in which way the _material_ should be drawn. This can be:
     material: <material>
 Define the material of the egg, e.g. `egg`, `CAT_SPAWN_EGG` or `DRAGON_EGG`. **This parameter is mandantory**. As long as the parameter _safeMode_ is set to _true_ in the starup section of the plugin's config.yml, you can only use variuos kind of eggs (normal Eggs, SpawnEggs and DragonEggs). Only these items are validated to be compatible with all the mechanismns this plugin deliveres. Please see the [Spigot Material Documentation](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for a list of materials.
 
-**Note:** Set the material to _PLAYER_HEAD_ to enable the Custom Head feature.
+**Note:** Set the material to _PLAYER_HEAD_ to enable the [[Custom Heads]] feature.
 
 **Note:** The safeMode will be removed in Verison 1.5
 
@@ -30,7 +30,7 @@ The name of the HeliumBaloon template. Only used if _mode_ is _BALLOON_.
     head: <String>
 The name of the head as defined in the heads.yml file. See [[heads]] for more information.
 
-**Note: ** This parameter is new in verison 1.5
+**Note:** This parameter is new in verison 1.5
 
 ## rewardAmount
     rewardAmount: <Integer>
