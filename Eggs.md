@@ -31,15 +31,17 @@ _Needed for: ANIMAL_
 
 Define the EnitiyType of the animal. Please see the [Spigot EntityType Documentation](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for a list on available Entiries. Only _Living Entiries_ like Rabbits or Chickens are allowed. If you select a _Monster_ here, it will automatically switched to _passive_, so it will not attack the players. If you want to have more control about the spawned animal (e.g. to spawn a Killerkarnickel), you must use the API and hook into the [[OstereierRefineAnimalEvent]].
 
-## balloon
-    balloon: <String>
-The name of the HeliumBaloon template. Only used if _mode_ is _BALLOON_.
-
 ## head
     head: <String>
+_Needed for: Custom Heads (ITEM or BLOCK)_
+
 The name of the head as defined in the heads.yml file. See [[heads]] for more information.
 
-**Note:** This parameter is new in verison 1.5
+## balloon
+    balloon: <String>
+_Needed for: BALLOON_
+
+The name of the HeliumBaloon template. See [[balloons]].
 
 ## rewardAmount
     rewardAmount: <Integer>
