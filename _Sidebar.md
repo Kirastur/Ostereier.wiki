@@ -57,6 +57,7 @@
 > * [[OstereierPlayerBuyItemEvent]]
 > * [[OstereierPlayerSellItemEvent]]
 > * [[OstereierStatisticEvent]]
+> * [[OstereierReloadDesignEvent]]
 * [[Advanced Topics]]
 > * [[Custom Heads]]
 > * [[Statistic Package]]
