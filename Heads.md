@@ -23,7 +23,7 @@ The import is very simple: Search the database until you find a head you like, t
 Let's have an example. Goto [Minecraft Heads](https://minecraft-heads.com/) and enter "easter egg" in the search box. Then you will see 200+ eggs. Pick a random Easter egg that you like, for example the "Easter Egg (blue)". This lead you to the property page of this egg, in my example [44346-easter-egg-blue](https://minecraft-heads.com/custom-heads/decoration/44346-easter-egg-blue). Scoll down the page until the bottom. 
 On the second line from the bottom you will find some data named "value". This is the information you need.
 
-Now open the _heads.yml_ file in the plugin config directory. We will create new entry there, name it "easter-egg-blue" and attach the data to it:
+Now open the _heads.yml_ file in the plugin config directory. We will create a new entry there, name it "easter-egg-blue" and attach the data to it:
 
     "rainbow-dice-all-2s": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2UyNGE2N2ZhYTJhOGVmOGZjYmI2ZGI0MTA1N2RiNTUwNzIwYjg4OTlkYzZjZTU5ZTUwOTI5OGNmZDY0MzgwIn19fQ=="
     "easter-egg-blue" :"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjE1NGJhNDJkMjgyMmY1NjUzNGU3NTU4Mjc4OTJlNDcxOWRlZWYzMjhhYmI1OTU4NGJlNjk2N2YyNWY0OGNiNCJ9fX0="
