@@ -1,7 +1,14 @@
 # Reload
 ### reload(CommandSender initiator)
     public void reload(CommandSender initiator) throws OstereierException
-Reloads all parts of the configuration. The _initiator_ is only used for the admin notifications.
+Reloads all parts of the configuration. The _initiator_ is only used for the admin notifications. The reload contains (in this order):
+
+1. Reload the [[messages]]
+1. Reload the configuration from config.yml
+1. Reload [[Currencies]] and Shop [[Offers]]
+1. Reload the design and spawnpoints by sending an [[OstereierReloadDesignEvent]]
+1. Re-initialite the [[EconomyProvider]]
+1. Re-initialize the [[Statistic Package]]
 
 # Sanity Check
 ### performSanityCheck
