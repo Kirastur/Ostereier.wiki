@@ -43,6 +43,7 @@
 > * [[Other functions]]
 * [[Events]]
 > * [[OstereierEditorChangeEvent]]
+> * [[OstereierRefineAnimalEvent]]
 > * [[OstereierCustomDrawEggEvent]]
 > * [[OstereierGameStartEvent]]
 > * [[OstereierGameStopEvent]]
