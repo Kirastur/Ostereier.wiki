@@ -3,7 +3,7 @@
 1. Join the server as a player who has OP permissions.
 1. Start the Ostereier-Editor by entering `/ostereier editor start`
 1. Use the left mousebutton to place some eggs. You can remove eggs with the right mousebutton.
-1. Enter `/ostereier template template2` to change the template and add some more eggs. The new eggs are displayed as dragon eggs. You can use `/ostereier info templates` to get a list of available templates.
+1. Enter `/ostereier template DemoBlock` to change the template and add some more eggs. The new eggs are displayed as dragon eggs. You can use `/ostereier list templates` to get a list of available templates.
 1. Leave the Editor by entering `/ostereier editor stop`
 1. Start the easteregg hunt with `/ostereier game start`
 1. Collect some eggs. A short time after you have collected an egg, a new egg will spawn at a different location.
@@ -17,7 +17,7 @@
 ## Customizing the design
 Have a look at the [[Eggs]] and [[Templates]] files and configure your own eggs there. Then look at [[Offers]] to create your own offers for the shop.
 
-**Note:** You can use the demo _template3_ only if you have installed the _HeliumBalloon_ plugin.
+**Note:** You can use the _DemoBallon_ Template only if you have installed the _HeliumBalloon_ plugin.
 
 ## Preparing for production
 If you are planning to use this plugin in a production environment with a lot of real players, you should consider to integrate ostereier in you economy system. Please see [[Economy]] and [[Currencies]] for more information.
