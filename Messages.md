@@ -6,7 +6,7 @@ The following customizable texts are stored here:
 * **Editor**: Statusbar (_read/write_ and _readonly_ displaytext)
 * **Scoreboard**: Title
 * **Shop**: Title and Wallet
-* **Calendar**: Informational meessages
+* **Calendar**: Informational messages
 * **Reload**: Informational messages
 * **Commands**: All command output
 * **Exceptions**: All exception messages
