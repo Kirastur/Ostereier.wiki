@@ -5,22 +5,31 @@ There can be different types of eggs, all with a different paintings and rewards
 
 # Parameters
 ## mode
-    mode: ITEM | BLOCK | CUSTOM | BALLOON
+    mode: ITEM | BLOCK | ANIMAL | BALLOON | CUSTOM |
 _Default: ITEM_
 
-Define in which way the _material_ should be drawn. This can be:
+Define in which way the egg should be drawn. This can be:
 * **ITEM**: Is a collectable ItemStack (a "drop")
 * **BLOCK**: Is a block on the map
-* **CUSTOM**: Is custom block where a 3rd party plugin is responsible for drawing the egg
+* **ANIMAL**: Is a Living Entiry (e.g. a rabbit)
 * **BALLOON**: A HeliumBalloon template. See the [[HeliumBalloon]] integeration page for more information
+* **CUSTOM**: Is custom object where a 3rd party plugin is responsible for drawing the egg
 
 ## material
     material: <material>
-Define the material of the egg, e.g. `egg`, `CAT_SPAWN_EGG` or `DRAGON_EGG`. **This parameter is mandantory**. As long as the parameter _safeMode_ is set to _true_ in the starup section of the plugin's config.yml, you can only use variuos kind of eggs (normal Eggs, SpawnEggs and DragonEggs). Only these items are validated to be compatible with all the mechanismns this plugin deliveres. Please see the [Spigot Material Documentation](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for a list of materials.
+_Needed for: ITEM, BLOCK and Custom-Heads_
+
+Define the material of the egg, e.g. `EGG`, `CAT_SPAWN_EGG` or `DRAGON_EGG`. Please see the [Spigot Material Documentation](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for a list of materials. Odd materials like AIR, WATER and LAVA are not allowed. Please be carefull when you select a material with a special treatment, e.g. hopper.
 
 **Note:** Set the material to _PLAYER_HEAD_ to enable the [[Custom Heads]] feature.
 
-**Note:** The safeMode will be removed in Verison 1.5
+**Note:** The _safeMode_ (which limits the allowed materials to eggs) is removed in Verison 1.5
+
+## animal
+    animal: <String>
+_Needed for: ANIMAL_
+
+Define the EnitiyType of the animal. Please see the [Spigot EntityType Documentation](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for a list on available Entiries. Only _Living Entiries_ like Rabbits or Chickens are allowed. If you select a _Monster_ here, it will automatically switched to _passive_, so it will not attack the players. If you want to have more control about the spawned animal (e.g. to spawn a Killerkarnickel), you must use the API and hook into the [[OstereierRefineAnimalEvent]].
 
 ## balloon
     balloon: <String>
