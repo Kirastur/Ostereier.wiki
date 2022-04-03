@@ -25,12 +25,12 @@ For the next versions of Ostereier we are planning the following features:
 * Improve compatibility with WorldGuard
 * Rewrite the lore for Items bought from the Ostereier-Shop if the player changes his language
 * Supress the name of the template in the editor status bar if only one template is defined
-* "CancelWithReason" for Events
+* New methods to collect eggs (hitbox collision and projectile)
+* Private eggs (Each player has his own set of eggs he can collect)
 * Permission for Templates (Editor-Mode)
+* "CancelWithReason" for Events
+* Async ReloadDesign Event
 * MYSQL Database for design-elemets and internal score storage
-* Add animals as egghuntable objects
-* Use heads as egghuntable objects
 * Consumable items (items gives the player a permanent permission or add him to a LuckPerms group)
 * Player needs a (consumeable / non-consumeable) item to collect the eggs
-* Private eggs (Each player has his own set of eggs he can collect)
 * More economy provider (please give us a hint which provider you neeed)
