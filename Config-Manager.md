@@ -3,6 +3,14 @@ The Config Manager is responsible for all configuration information. Normally th
 
 # API functions
 
+### findHead
+    public ConfigHead findHead(String headName)
+Find the definition for a _custom head_ as defined in the heads.yml file. See [[Custom Heads]] and the [[heads]].yml file.
+
+### getHeads
+    public List<ConfigHead> getHeads()
+Get all _custom head_ definitions as defined in the heads.yml file.
+
 ### findEgg
     public ConfigEgg findEgg(String eggName)
 Find the definition of an egg as defined in the eggs.yml file. The _eggName_ is the name of the configuration section. 
