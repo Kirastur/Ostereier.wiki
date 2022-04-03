@@ -33,7 +33,7 @@ This plugin has three different reporting systems:
 * Statistical reporting (see [[Statistic]] and [[Statistic Package]])
 
 ## Use ostereier in you own plugin
-The plugin is designed as an all-in-one solution with editor, game, economy, shop and calendar. But if you think this is not enough to fulfill you need, you should look at our [[API]] with more than 50 function and more than 10 different events.
+The plugin is designed as an all-in-one solution with editor, game, economy, shop and calendar. But if you think this is not enough to fulfill you need, you should look at our [[API]] with more than 50 function and more than 15 different events.
 
 # Repair
 If the server has crashed while there are eggs on the map, you can remove them using the `/osteradmin checkWorld World` command to execute a sanity check. This removes all eastereggs not assigned to the curren plugin-instance (editor and game).
@@ -42,6 +42,6 @@ If the server has crashed while there are eggs on the map, you can remove them u
 Therew are some limitations due to the minecraft logic we can't overcome:
 
 1. In Adventure Modus, players can't collect eggs with _left-mouse-click_ method.
-1. Balloons and Blocks can't be collected using the _collect_ method.
+1. Only items can be collected using the _collect_ method.
 1. In Editor-Mode, Balloons can't be removed with left mouse click. So take care that _editor.swapMouseButtonsForEggs_ is set to _true_.
 
