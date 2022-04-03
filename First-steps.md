@@ -6,7 +6,8 @@
 1. Enter `/ostereier template DemoBlock` to change the template and add some more eggs. The new eggs are displayed as dragon eggs. You can use `/ostereier list templates` to get a list of available templates.
 1. Leave the Editor by entering `/ostereier editor stop`
 1. Start the easteregg hunt with `/ostereier game start`
-1. Collect some eggs. A short time after you have collected an egg, a new egg will spawn at a different location.
+1. Collect some eggs, e.g. by walking over the egg or by mouse-click. See the limitations below.
+1. A short time after you have collected an egg, a new egg will spawn at a different location.
 1. Watch the points increasing on the scoreboard on every collect.
 1. When you have collected enough points, use  `/ostereier shop` to open the ostereier-shop, and buy some items there. You always can return the items and get the points back.
 1. End the game with `/ostereier game stop`
@@ -42,6 +43,7 @@ If the server has crashed while there are eggs on the map, you can remove them u
 Therew are some limitations due to the minecraft logic we can't overcome:
 
 1. In Adventure Modus, players can't collect eggs with _left-mouse-click_ method.
+1. Depending on your configuration players may need additional minecraft-permissions to collect _items_ and _blocks_ with _right-mouse-click_ method.
 1. Only _items_ can be collected using the _collect_ method.
-1. In Editor-Mode, Balloons can't be removed with left mouse click. So take care that _editor.swapMouseButtonsForEggs_ is set to _true_.
+1. In Editor-Mode, _Balloons_ can't be removed with left mouse click. So take care that _editor.swapMouseButtonsForEggs_ is set to _true_.
 
