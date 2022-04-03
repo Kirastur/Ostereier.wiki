@@ -31,3 +31,10 @@ Now open the _heads.yml_ file in the plugin config directory. We will create a n
 **Note**: In our example, we cut off the rest of the line so that it doesn't get too long. The first characters of the string are always the same for all heads.
 
 Now you can got to the [[Eggs]] file and use the head defined there for you eggs.
+
+    demo6:
+       material: PLAYER_HEAD
+       head: "easter-egg-blue"
+
+Don't forget to link the egg with [[templates]].
+
