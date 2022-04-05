@@ -18,3 +18,5 @@ because EssentialsX does not check if the event is already cancelled. As a worka
 ## HeliumBalloon
 Sometimes you get an error "There is no egg at this location" if you try to remove a HeliumBalloon egg in Editor mode. You can ignore this message.
 
+## ops.json
+There is a strange issue we have seen at least with Minecraft Version 1.16.5. If you are a normal player (no OP) in Adventure or Survival mode, and at least one other player is configured as OP in ops.json, you cannot collect eggs with right-mouse-click, because the Minecraft Server is supressing the PlayerInteractEvent. As soon as you remove all players from ops.json (or delete ops.json so that the minecraft server creates an empty one at next server start), the PlayerInteractEvent is sent as expected. We havn't tested all Minecraft version, but it seems that in the current 1.17.x and 1.18.x  Minecraft Server this is fixed.
