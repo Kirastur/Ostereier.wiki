@@ -43,7 +43,7 @@ If the server has crashed while there are eggs on the map, you can remove them u
 Therew are some limitations due to the minecraft logic we can't overcome:
 
 1. In Adventure Modus, players can't collect eggs with _left-mouse-click_ method.
-1. Depending on your configuration players may need additional minecraft-permissions to collect _items_ and _blocks_ with _right-mouse-click_ method.
 1. Only _items_ can be collected using the _collect_ method.
 1. In Editor-Mode, _Balloons_ can't be removed with left mouse click. So take care that _editor.swapMouseButtonsForEggs_ is set to _true_.
+1. Please see [[Bugs and Workarounds]] for other issues preventing you from collecting eggs.
 
